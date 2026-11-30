@@ -533,5 +533,9 @@
     "progressiveWorldMapTooltip": "Progressive World Maps: {{maps}}",
     "swimProgress": "You swam {{distance}}m!",
     "swimRecord": "Your high score is {{distance}}m",
-    "talkingCandySwim3000Requirement": "swim at least 3000m in the sea (your record is {{record}}m)"
+    "talkingCandySwim3000Requirement": "swim at least 3000m in the sea (your record is {{record}}m)",
+    "apReconfigTab": "Reconfig",
+    "apReconfigDescription": "If you regret setting any of these YAML options, you can reconfigure them here.",
+    "apReconfigDeathLink": "Death Link",
+    "apReconfigEnergyLink": "Energy Link"
 }

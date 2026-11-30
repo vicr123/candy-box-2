@@ -47,6 +47,10 @@ export class Village extends Place{
             this.update();
             this.getGame().updatePlace();
         })
+        Archipelago.events.addListener("energyLinkEnabledChanged", () => {
+            this.update();
+            this.getGame().updatePlace();
+        });
     }
     
     // Public methods    
@@ -134,7 +138,7 @@ export class Village extends Place{
             x, x+11, y+5
         ];
 
-        if (Archipelago.slotData?.gifting || Archipelago.slotData?.energyLink) {
+        if (Archipelago.slotData?.gifting || Archipelago.energyLinkEnabled.current) {
             this.renderArea.addMultipleAsciiButtons("mapVillageFirstHouseButton", ...buttonArgs);
             // Comments
             this.renderArea.addFullComment(x + 6, y + 6, Database.getText("shareHouse"), Database.getTranslatedText("shareHouse"), "mapVillageFirstHouseComment");

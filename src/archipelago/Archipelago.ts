@@ -25,8 +25,9 @@ declare const __LAST_TAG: string;
 declare const __COMMITS_SINCE_LAST_TAG: string;
 
 type ConnectionStatus = "disconnected" | "connecting" | "connected";
-type ArchipelagoEventTypes = "connectionStatusChanged" | "apLogUpdated" | "itemToBeProcessed" | "connectionErrorStringChanged" | "apCountdownChanged" | "expectedClientVersionChanged" | "apPageChanged" | "energyLinkUpdated" | "saveDataUpdated" | "trackerOpenChanged" | "selfGoaledChanged";
-export type ArchipelagoPlacePage = "backupRestore" | "connection" | "chat" | "hint" | "tracker" | "startInterstitial";
+type ArchipelagoEventTypes = "connectionStatusChanged" | "apLogUpdated" | "itemToBeProcessed" | "connectionErrorStringChanged" | "apCountdownChanged" | "expectedClientVersionChanged" | "apPageChanged" | "energyLinkUpdated" | "saveDataUpdated" | "trackerOpenChanged" | "selfGoaledChanged" | "deathLinkEnabledChanged" | "energyLinkEnabledChanged";
+export type ArchipelagoPlacePage = "backupRestore" | "connection" | "chat" | "hint" | "tracker" | "startInterstitial" | "reconfig";
+type KnownPrefixedDataStorageKey = "deathLinkEnabled" | "energyLinkEnabled";
 
 export type ArchipelagoEntrance = "THE_CELLAR" | "THE_DESERT" | "THE_BRIDGE" | "THE_OCTOPUS_KING" |
     "THE_NAKED_MONKEY_WIZARD" | "THE_FOREST" | "THE_CASTLE_ENTRANCE" | "THE_GIANT_NOUGAT_MONSTER" | "THE_CASTLE_EGG_ROOM" |
@@ -138,6 +139,9 @@ export namespace Archipelago {
 
     export let apPage = createObservable<ArchipelagoPlacePage>("connection", events, "apPageChanged");
 
+    export const deathLinkEnabled = createObservable(false, events, "deathLinkEnabledChanged");
+    export const energyLinkEnabled = createObservable(false, events, "energyLinkEnabledChanged");
+
     export let equivalence: string[][] = [];
 
     export async function connect() {
@@ -197,27 +201,18 @@ export namespace Archipelago {
                 await loadGameItemText(game);
             }
 
-            const tags = [];
-            if (slotData.deathLink) {
-                tags.push("DeathLink")
-            }
-            if (slotData.energyLink) {
-                tags.push("EnergyLink")
-                await client.storage.notify([energyLinkStorageName()], (key, value, oldValue) => {
-                    if (key == energyLinkStorageName()) {
-                        events.emit("energyLinkUpdated");
-                    }
-                });
-            }
-            if (slotData.gifting) {
-                await giftManager.openGiftBox(false, [...new Set(sendableItems.flatMap(x => x.traits))]);
-                // Process any gifts we might have received while we were offline
-                await Archipelago.giftManager.fetchGifts();
-                for (const gift of Archipelago.giftManager.gifts()) {
-                    await receiveGift(gift);
+            await client.storage.fetch(calculatedPrefixedDataStorageKey("deathLinkEnabled"), true);
+            await client.storage.fetch(calculatedPrefixedDataStorageKey("energyLinkEnabled"), true);
+            recalculateDeathLink();
+            recalculateEnergyLink();
+            await client.storage.notify([calculatedPrefixedDataStorageKey("deathLinkEnabled")], recalculateDeathLink);
+            await client.storage.notify([calculatedPrefixedDataStorageKey("energyLinkEnabled")], recalculateEnergyLink);
+            await client.storage.notify([energyLinkStorageName()], (key, value, oldValue) => {
+                if (key == energyLinkStorageName()) {
+                    events.emit("energyLinkUpdated");
                 }
-            }
-            client.updateTags(tags)
+            });
+            await updateTags();
 
             await client.storage.notify([ArchipelagoSaving.saveStorageKey()], (key, value, oldValue) => {
                 if (key == ArchipelagoSaving.saveStorageKey()) {
@@ -262,6 +257,51 @@ export namespace Archipelago {
             console.log(e);
             return false;
         }
+    }
+
+    export function calculatedPrefixedDataStorageKey(key: KnownPrefixedDataStorageKey) {
+        return `Slot:${Archipelago.client.players.self.team}:${Archipelago.client.players.self.slot}:${key}`
+    }
+
+    function recalculateDeathLink() {
+        const storageEnabled = Archipelago.client.storage.store[calculatedPrefixedDataStorageKey("deathLinkEnabled")];
+        if (typeof storageEnabled == "boolean") {
+            deathLinkEnabled.current = storageEnabled
+        } else {
+            // No change, pull from YAML
+            deathLinkEnabled.current = !!slotData.deathLink;
+        }
+        updateTags();
+    }
+
+    function recalculateEnergyLink() {
+        const storageEnabled = Archipelago.client.storage.store[calculatedPrefixedDataStorageKey("energyLinkEnabled")];
+        if (typeof storageEnabled == "boolean") {
+            energyLinkEnabled.current = storageEnabled
+        } else {
+            // No change, pull from YAML
+            energyLinkEnabled.current = !!slotData.energyLink;
+        }
+        updateTags();
+    }
+
+    export async function updateTags() {
+        const tags = [];
+        if (deathLinkEnabled.current) {
+            tags.push("DeathLink")
+        }
+        if (energyLinkEnabled.current) {
+            tags.push("EnergyLink")
+        }
+        if (slotData.gifting) {
+            await giftManager.openGiftBox(false, [...new Set(sendableItems.flatMap(x => x.traits))]);
+            // Process any gifts we might have received while we were offline
+            await Archipelago.giftManager.fetchGifts();
+            for (const gift of Archipelago.giftManager.gifts()) {
+                await receiveGift(gift);
+            }
+        }
+        client.updateTags(tags)
     }
 
     export function finaliseConnection() {

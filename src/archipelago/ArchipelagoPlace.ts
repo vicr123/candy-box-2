@@ -72,6 +72,10 @@ export class ArchipelagoPlace extends Place {
         {
             text: "apTrackerTab",
             page: "tracker"
+        },
+        {
+            text: "apReconfigTab",
+            page: "reconfig"
         }
     ]
 
@@ -104,6 +108,8 @@ export class ArchipelagoPlace extends Place {
         });
         Archipelago.events.on("apCountdownChanged", this.externalUpdate.bind(this));
         Archipelago.events.on("apLogUpdated", this.externalUpdate.bind(this));
+        Archipelago.events.on("deathLinkEnabledChanged", this.externalUpdate.bind(this));
+        Archipelago.events.on("energyLinkEnabledChanged", this.externalUpdate.bind(this));
     }
 
     willBeDisplayed() {
@@ -222,6 +228,9 @@ export class ArchipelagoPlace extends Place {
                 break;
             case "tracker":
                 this.renderTracker(y);
+                break;
+            case "reconfig":
+                this.renderReconfig(y);
                 break;
         }
     }
@@ -705,6 +714,39 @@ export class ArchipelagoPlace extends Place {
 
         this.renderArea.addAsciiRealButton(Database.getText("apTrackerOpen"), 7, y + yAdd + 3, "apTrackerOpen", Database.getTranslatedText("apTrackerOpen"));
         this.renderArea.addLinkCall(".apTrackerOpen", new CallbackCollection(this.apTrackerOpen.bind(this)));
+    }
+
+    private renderReconfig(y: number) {
+        let yAdd = 0;
+        this.renderArea.drawString(Database.getText("apReconfigDescription"), 0, y);
+        yAdd += 2;
+
+        const reconfigurationOptions = [
+            {
+                text: "apReconfigDeathLink",
+                enabled: Archipelago.deathLinkEnabled.current,
+                onChange: (enabled: boolean) => {
+                    Archipelago.client.storage.prepare(Archipelago.calculatedPrefixedDataStorageKey("deathLinkEnabled"), false).replace(enabled).commit();
+                }
+            },
+            {
+                text: "apReconfigEnergyLink",
+                enabled: Archipelago.energyLinkEnabled.current,
+                onChange: (enabled: boolean) => {
+                    Archipelago.client.storage.prepare(Archipelago.calculatedPrefixedDataStorageKey("energyLinkEnabled"), false).replace(enabled).commit();
+                }
+            }
+        ];
+
+        for (const option of reconfigurationOptions) {
+            // Text
+            this.renderArea.drawString(Database.getText(option.text), 4, y + yAdd);
+
+            // The checkbox
+            this.renderArea.addCheckbox(0, y + yAdd, new CallbackCollection(() => option.onChange(true)), new CallbackCollection(() => option.onChange(false)), option.text + "Checkbox", option.enabled);
+
+            yAdd += 1;
+        }
     }
 
     private changeApUrl(): void{

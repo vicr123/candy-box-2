@@ -30,6 +30,10 @@ export class ShareHouse extends House {
             this.update();
             this.getGame().updatePlace();
         })
+        Archipelago.events.addListener("energyLinkEnabledChanged", () => {
+            this.update();
+            this.getGame().updatePlace();
+        });
     }
 
     public getRenderArea(): RenderArea{
@@ -92,7 +96,7 @@ export class ShareHouse extends House {
             61, 81, 26,
             61, 81, 27,
         ];
-        if (Archipelago.slotData.energyLink) {
+        if (Archipelago.energyLinkEnabled.current) {
             this.renderArea.addMultipleAsciiButtons("shareHouseNrgButton", ...nrgButtonArgs);
             // Comments
             this.renderArea.addFullComment(71, 28, Database.getText("energyRoomComment"), Database.getTranslatedText("energyRoomComment"), "shareHouseNrgComment");
