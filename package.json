@@ -19,7 +19,8 @@
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
     "react-draggable": "^4.5.0",
-    "react-i18next": "^15.7.4"
+    "react-i18next": "^15.7.4",
+    "string-argv": "^0.4.0"
   },
   "devDependencies": {
     "@types/figlet": "^1.7.0",

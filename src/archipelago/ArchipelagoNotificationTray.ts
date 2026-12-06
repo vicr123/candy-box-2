@@ -300,15 +300,19 @@ export class ArchipelagoNotificationView {
                 if (notification.trap) {
                     pre2.innerText = Database.getTranslatedTextWithFallback("itemTrap");
                     pre2.style.color = "white";
-                    pre2.style.backgroundColor = "#FF0000";
+                    pre2.style.backgroundColor = "var(--item-trap)";
                 } else if (notification.progression && notification.useful) {
                     pre2.innerText = Database.getTranslatedTextWithFallback("itemProgUseful");
                     pre2.style.color = "white";
-                    pre2.style.backgroundColor = "#9c6400";
+                    pre2.style.backgroundColor = "var(--item-progression-useful)";
                 } else if (notification.useful) {
                     pre2.innerText = Database.getTranslatedTextWithFallback("itemUseful");
                     pre2.style.color = "white";
-                    pre2.style.backgroundColor = "#009600";
+                    pre2.style.backgroundColor = "var(--item-useful)";
+                } else if (notification.progression) {
+                    pre2.innerText = Database.getTranslatedTextWithFallback("itemProgression");
+                    pre2.style.color = "white";
+                    pre2.style.backgroundColor = "var(--item-progression)";
                 }
                 break;
             case "selfgive":

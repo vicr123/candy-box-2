@@ -4,7 +4,7 @@ import {Main} from "./main/main";
 import "./main/string_prototype"
 
 import "./design.css"
-import "./archipelago/tracker/TrackerMain"
+import "./archipelago/breakouts/BreakoutMain"
 
 declare const __HEAD_COMMIT: string;
 declare const __VERSIONSTRING: string;

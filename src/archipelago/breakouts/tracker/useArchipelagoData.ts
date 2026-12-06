@@ -1,5 +1,5 @@
 import {useCallback, useEffect, useMemo, useState} from "react";
-import {Archipelago, ArchipelagoEntrance, GoalConditions} from "../Archipelago";
+import {Archipelago, ArchipelagoEntrance, GoalConditions} from "../../Archipelago";
 import {Item} from "archipelago.js";
 
 export function useArchipelagoData() {

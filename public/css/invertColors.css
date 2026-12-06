@@ -4,6 +4,8 @@
     --foreground-color: white;
     --background-color: black;
     --selection-color: rgb(64, 64, 64);
+
+    --item-progression: #AF99EF;
 }
 
 body, #centeredContent{

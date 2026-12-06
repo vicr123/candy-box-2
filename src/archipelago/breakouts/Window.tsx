@@ -1,25 +1,22 @@
-import {useRef, useState} from "react";
+import {Dispatch, MouseEvent, ReactNode, SetStateAction, useRef, useState} from "react";
 import Draggable from "react-draggable";
-
-import Styles from "./TrackerWindow.module.css"
-import TrackerHeaderStyles from "./TrackerHeader.module.css"
-import {TrackerHeader} from "./TrackerHeader";
-import { TrackerFooter } from "./TrackerFooter";
-import {useTracker} from "./useTrackerController";
-import {LocationsTracker} from "./LocationsTracker";
-import {NavigationTracker} from "./NavigationTracker";
-import {MouseEvent} from "react";
+import Styles from "./window.module.css";
 
 const RESIZE_MARGIN = 8;
-
 type ResizeEdge = 'top' | 'right' | 'bottom' | 'left' | 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right' | null;
 
-export function TrackerWindow() {
-    const {currentTab, rolledUp} = useTracker();
+export function Window({title, onClose, children, initialWidth, initialHeight}: {
+    title: string,
+    onClose: () => void,
+    children: ReactNode,
+    initialWidth?: number;
+    initialHeight?: number;
+}) {
+    const [rolledUp, setRolledUp] = useState(false)
     const nodeRef = useRef<HTMLDivElement>({} as any);
 
-    const [width, setWidth] = useState(400);
-    const [height, setHeight] = useState(700);
+    const [width, setWidth] = useState(initialWidth ?? 400);
+    const [height, setHeight] = useState(initialHeight ?? 700);
     const [position, setPosition] = useState({x: 100, y: 100})
     const [cursor, setCursor] = useState('default');
     const [isResizing, setIsResizing] = useState(false);
@@ -129,31 +126,43 @@ export function TrackerWindow() {
         document.addEventListener('mouseup', handleMouseUp);
     };
 
-    return <Draggable
-        nodeRef={nodeRef}
-        position={position}
-        onDrag={(e, delta) => setPosition({x: delta.x, y: delta.y})}
-        handle={`.${TrackerHeaderStyles.trackerHeader}`}
-    >
-        <div ref={nodeRef}>
-            <div
-                className={Styles.trackerWrapper}
-                style={{width: `${width}px`, height: rolledUp ? undefined : `${height}px`, cursor}}
-                onMouseMove={handleMouseMove}
-                onMouseDown={handleMouseDown}
-                onMouseLeave={() => !isResizing && setCursor('default')}
-            >
+    return <div style={{position: "fixed", width: 0, height: 0}}>
+        <Draggable
+            nodeRef={nodeRef}
+            position={position}
+            onDrag={(e, delta) => setPosition({x: delta.x, y: delta.y})}
+            handle={`.${Styles.trackerHeader}`}
+        >
+            <div ref={nodeRef}>
                 <div
-                    className={[Styles.trackerWindow, ...(rolledUp ? [Styles.rolledUp] : [])].join(" ")}
+                    className={Styles.trackerWrapper}
+                    style={{width: `${width}px`, height: rolledUp ? undefined : `${height}px`, cursor}}
+                    onMouseMove={handleMouseMove}
+                    onMouseDown={handleMouseDown}
+                    onMouseLeave={() => !isResizing && setCursor('default')}
                 >
-                    <TrackerHeader/>
-                    {!rolledUp && <>
-                        {currentTab == "locations" && <LocationsTracker />}
-                        {currentTab == "navigation" && <NavigationTracker />}
-                        <TrackerFooter/>
-                    </>}
+                    <div
+                        className={[Styles.trackerWindow, ...(rolledUp ? [Styles.rolledUp] : [])].join(" ")}
+                    >
+                        <TitleBar title={title} setRolledUp={setRolledUp} onClose={onClose} />
+                        {!rolledUp && children}
+                    </div>
                 </div>
             </div>
-        </div>
-    </Draggable>
+        </Draggable>
+    </div>
+}
+
+export function TitleBar({title, setRolledUp, onClose}: {
+    title: string,
+    setRolledUp: Dispatch<SetStateAction<boolean>>;
+    onClose: () => void;
+}) {
+    return <div className={Styles.trackerHeader}>
+        <div>{title}</div>
+        <div style={{flexGrow: 1}} />
+        <div className={Styles.closeButton} onClick={() => setRolledUp(rolledUp => !rolledUp)}>&mdash;</div>
+        <span>&nbsp;</span>
+        <div className={Styles.closeButton} onClick={onClose}>x</div>
+    </div>
 }

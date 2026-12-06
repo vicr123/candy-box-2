@@ -314,6 +314,10 @@ export class ArchipelagoPlace extends Place {
         Archipelago.trackerOpen.current = !Archipelago.trackerOpen.current;
     }
 
+    private apTextClientOpen() {
+        Archipelago.textClientOpen.current = !Archipelago.textClientOpen.current;
+    }
+
     private async dialogueEditorOpen() {
         const {setupDialogueEditor} = await import("../item-text/editor/EditorRoot");
         setupDialogueEditor();
@@ -328,17 +332,16 @@ export class ArchipelagoPlace extends Place {
     }
 
     private renderApLog(y: number) {
-        Archipelago.apLog.draw(this.renderArea, new Pos(0, y));
+        let yAdd = 0;
+        this.renderArea.drawString(Database.getText("apTextClientDescription"), 0, y);
 
-        if (Archipelago.connectionStatus.current == "connected") {
-            this.renderArea.addSimpleInputOnEnter(0, 95, y + 32, new CallbackCollection(this.sendApMessage.bind(this)), "apMessage", chatMessage, true);
-            this.renderArea.addAsciiRealButton(Database.getText("apSend"), 95, y + 34, "apSend");
-            const translatedSendText = Database.getTranslatedText("apSend")
-            if (translatedSendText) {
-                this.renderArea.drawString(translatedSendText, 95 - translatedSendText.length - 1, y + 34, true);
-            }
-            this.renderArea.addLinkCall(".apSend", new CallbackCollection(this.sendApMessage.bind(this)));
+        if (Database.isTranslated()) {
+            this.renderArea.drawString(Database.getTranslatedTextWithFallback("apTextClientDescription"), 0, y + 3, true);
+            yAdd += 2;
         }
+
+        this.renderArea.addAsciiRealButton(Database.getText("apTextClientOpen"), 7, y + yAdd + 3, "apTextClientOpen", Database.getTranslatedText("apTextClientOpen"));
+        this.renderArea.addLinkCall(".apTextClientOpen", new CallbackCollection(this.apTextClientOpen.bind(this)));
     }
 
     private renderHints(y: number) {

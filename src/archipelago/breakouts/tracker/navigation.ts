@@ -1,7 +1,7 @@
 import {ArchipelagoData} from "./useArchipelagoData";
 import {TrackerDataPackageManager} from "./dataPackage";
 import {useEffect, useMemo, useState} from "react";
-import {Archipelago, ArchipelagoEntrance} from "../Archipelago";
+import {Archipelago, ArchipelagoEntrance} from "../../Archipelago";
 
 export function useNavigationTracker({}: ArchipelagoData, datapackage: TrackerDataPackageManager) {
     const [currentDestination, setCurrentDestination] = useState<ArchipelagoEntrance>()

@@ -1,4 +1,12 @@
-import {Client, clientStatuses, Item, itemsHandlingFlags, LoginError} from "archipelago.js";
+import {
+    Client,
+    clientStatuses,
+    Item,
+    itemsHandlingFlags,
+    LoginError,
+    MessageNode,
+    TextualMessageNode
+} from "archipelago.js";
 import EventEmitter from "eventemitter3";
 import {QuestLog} from "../main/QuestLog";
 import {QuestLogMessage} from "../main/QuestLogMessage";
@@ -25,7 +33,7 @@ declare const __LAST_TAG: string;
 declare const __COMMITS_SINCE_LAST_TAG: string;
 
 type ConnectionStatus = "disconnected" | "connecting" | "connected";
-type ArchipelagoEventTypes = "connectionStatusChanged" | "apLogUpdated" | "itemToBeProcessed" | "connectionErrorStringChanged" | "apCountdownChanged" | "expectedClientVersionChanged" | "apPageChanged" | "energyLinkUpdated" | "saveDataUpdated" | "trackerOpenChanged" | "selfGoaledChanged" | "deathLinkEnabledChanged" | "energyLinkEnabledChanged";
+type ArchipelagoEventTypes = "connectionStatusChanged" | "apLogUpdated" | "itemToBeProcessed" | "connectionErrorStringChanged" | "apCountdownChanged" | "expectedClientVersionChanged" | "apPageChanged" | "energyLinkUpdated" | "saveDataUpdated" | "trackerOpenChanged" | "selfGoaledChanged" | "deathLinkEnabledChanged" | "energyLinkEnabledChanged" | "textClientOpenChanged" | "messageHistoryChanged";
 export type ArchipelagoPlacePage = "backupRestore" | "connection" | "chat" | "hint" | "tracker" | "startInterstitial" | "reconfig";
 type KnownPrefixedDataStorageKey = "deathLinkEnabled" | "energyLinkEnabled";
 
@@ -117,6 +125,11 @@ function extractLoginArgument(type: "apUrl" | "apSlot" | "password") {
     }
 }
 
+export interface MessageEntry {
+    nodes: MessageNode[],
+    grouping?: "begin" | "middle" | "end"
+}
+
 export namespace Archipelago {
     export let apLink = extractLoginArgument("apUrl");
     export let apSlot = extractLoginArgument("apSlot");
@@ -130,12 +143,14 @@ export namespace Archipelago {
     export const apLog = new QuestLog(30, false);
     export const apCountdown = createObservable(0, events, "apCountdownChanged");
     export const goaled = createObservable(false, events, "selfGoaledChanged");
+    export const messageHistory: MessageEntry[] = [];
 
     export const connectionStatus = createObservable<ConnectionStatus>("disconnected", events, "connectionStatusChanged");
     export const connectionError = createObservable<string>("", events, "connectionErrorStringChanged");
     export const expectedClientVersion = createObservable("", events, "expectedClientVersionChanged");
 
     export const trackerOpen = createObservable(false, events, "trackerOpenChanged");
+    export const textClientOpen = createObservable(false, events, "textClientOpenChanged");
 
     export let apPage = createObservable<ArchipelagoPlacePage>("connection", events, "apPageChanged");
 
@@ -677,7 +692,12 @@ export class ScoutResults {
     }
 }
 
-Archipelago.client.messages.on("message", content => console.log(content));
+Archipelago.client.messages.on("message", (content, nodes) => {
+    console.log(content);
+
+    Archipelago.messageHistory.push({nodes: nodes});
+    Archipelago.events.emit("messageHistoryChanged");
+});
 Archipelago.client.messages.on("chat", (message, player) => {
     for (const line of message.split("\n")) {
         if (player.name == Archipelago.client.name) {

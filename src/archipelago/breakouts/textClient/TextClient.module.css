@@ -1,0 +1,134 @@
+.textArea {
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.messageArea {
+    display: flex;
+    border-top: 1px solid var(--foreground-color);
+}
+
+.messageField {
+    flex-grow: 1;
+    border: none;
+}
+
+.messageItem:nth-child(odd) {
+    background: rgba(127, 127, 127, 0.2);
+}
+
+.messageItem span {
+    white-space: pre-wrap;
+}
+
+.json_bold {
+    font-weight: bold;
+}
+
+.json_underline {
+    text-decoration: underline;
+}
+
+.json_black {
+    color: var(--black-color);
+}
+
+.json_red {
+    color: var(--red-color);
+}
+
+.json_green {
+    color: var(--green-color);
+}
+
+.json_yellow {
+    color: var(--yellow-color);
+}
+
+.json_blue {
+    color: var(--blue-color);
+}
+
+.json_magenta {
+    color: var(--magenta-color);
+}
+
+.json_cyan {
+    color: var(--cyan-color);
+}
+
+.json_white {
+    color: var(--white-color);
+}
+
+.json_black_bg {
+    background-color: var(--black-color);
+}
+
+.json_red_bg {
+    background-color: var(--red-color);
+}
+
+.json_green_bg {
+    background-color: var(--green-color);
+}
+
+.json_yellow_bg {
+    background-color: var(--yellow-color);
+}
+
+.json_blue_bg {
+    background-color: var(--blue-color);
+}
+
+.json_purple_bg {
+    background-color: var(--magenta-color);
+}
+
+.json_cyan_bg {
+    background-color: var(--cyan-color);
+}
+
+.json_white_bg {
+    background-color: var(--white-color);
+}
+
+.json_entrance {
+    color: var(--entrance-color);
+}
+
+.json_location {
+    color: var(--location-color);
+}
+
+.json_player_us {
+    font-weight: bold;
+    color: var(--player-us-color);
+}
+
+.json_player_other {
+    font-weight: bold;
+    color: var(--player-other-color);
+}
+
+.json_item_filler {
+    font-weight: bold;
+    color: var(--item-filler);
+}
+
+.json_item_progression {
+    color: var(--item-progression);
+}
+
+.json_item_useful {
+    color: var(--item-useful);
+}
+
+.json_item_trap {
+    color: var(--item-trap);
+}
+
+.json_item_progression.json_item_useful {
+    color: var(--item-progression-useful);
+}
