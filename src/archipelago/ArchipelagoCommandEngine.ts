@@ -111,6 +111,52 @@ const commands = {
             description: "Send ready status to server",
             args: {}
         }
+    ],
+    "/missing": [
+        {
+            fn: async () => {
+                const missing = Archipelago.client.room.missingLocations;
+                pushNodes(new TextualMessageNode(Archipelago.client, {
+                    type: "text",
+                    text: `${missing.length} remaining locations:`
+                }));
+
+                for (const locationId of missing) {
+                    pushNodes(
+                        new LocationMessageNode(Archipelago.client, {
+                            type: "location_id",
+                            player: Archipelago.client.players.self.slot,
+                            text: locationId.toString(),
+                        }),
+                    )
+                }
+            },
+            description: "List all missing location checks",
+            args: {}
+        }
+    ],
+    "/completed": [
+        {
+            fn: async () => {
+                const missing = Archipelago.client.room.checkedLocations;
+                pushNodes(new TextualMessageNode(Archipelago.client, {
+                    type: "text",
+                    text: `${missing.length} completed locations:`
+                }));
+
+                for (const locationId of missing) {
+                    pushNodes(
+                        new LocationMessageNode(Archipelago.client, {
+                            type: "location_id",
+                            player: Archipelago.client.players.self.slot,
+                            text: locationId.toString(),
+                        }),
+                    )
+                }
+            },
+            description: "List completed location checks",
+            args: {}
+        }
     ]
 } as Record<string, ArchipelagoCommandWithArity[]>;
 
