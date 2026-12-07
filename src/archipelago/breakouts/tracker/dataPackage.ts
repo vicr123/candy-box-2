@@ -68,7 +68,7 @@ type TrackerRuleMethodExpression = TrackerRuleMethod[]
 //     // expression type, operand
 //     ["not", TrackerRuleExpression];
 
-type TrackerRuleExpression = {
+export type TrackerRuleExpression = {
     rule: "And",
     children: TrackerRuleExpression[]
 } | {
@@ -135,7 +135,7 @@ function coreReachable(archipelagoData: ArchipelagoData, loadedDataPackage: Trac
     return true;
 }
 
-function coreEvaluate(archipelagoData: ArchipelagoData, loadedDataPackage: TrackerDataPackage, expression: TrackerRuleExpression) {
+function coreEvaluate(archipelagoData: ArchipelagoData, loadedDataPackage: TrackerDataPackage, expression: TrackerRuleExpression): boolean {
     switch (expression.rule) {
         case "False_":
             return false;

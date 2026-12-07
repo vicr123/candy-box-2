@@ -1,0 +1,62 @@
+.logic {
+    grid-area: body;
+
+    display: grid;
+    grid-template-areas: "selection" "logic";
+    grid-template-rows: max-content 1fr;
+
+    overflow-y: auto;
+}
+
+.logicGroup {
+    border-bottom: 1px solid var(--foreground-color);
+    padding: 4px;
+}
+
+.stepExplanation {
+    font-style: italic;
+}
+
+.rootExpression {
+    display: flex;
+    flex-direction: column;
+    margin: 2px;
+}
+
+.boxed {
+    border: 1px solid var(--foreground-color);
+}
+
+.reachable {
+    background-color: #00FF00;
+}
+
+.notReachable {
+    background-color: var(--background-color);
+}
+
+.booleanExpression {
+    display: grid;
+    grid-template-areas: "operator rules";
+    grid-template-columns: 30px 1fr;
+    align-items: center;
+    gap: 4px;
+
+    padding: 2px;
+}
+
+.expressionList {
+    border: 1px solid var(--foreground-color);
+}
+
+.expressionList > div {
+    border-bottom: 1px solid var(--foreground-color);
+}
+
+.expressionList > div:last-child {
+    border-bottom: none;
+}
+
+.operator {
+    text-align: right;
+}

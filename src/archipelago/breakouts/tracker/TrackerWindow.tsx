@@ -5,6 +5,7 @@ import {NavigationTracker} from "./NavigationTracker";
 import {Window} from "../Window";
 import {Archipelago} from "../../Archipelago";
 import {useTranslation} from "react-i18next";
+import {LogicTracker} from "./LogicTracker";
 
 export function TrackerWindow() {
     const {currentTab} = useTracker();
@@ -18,6 +19,7 @@ export function TrackerWindow() {
         <>
             {currentTab == "locations" && <LocationsTracker />}
             {currentTab == "navigation" && <NavigationTracker />}
+            {currentTab == "logic" && <LogicTracker />}
             <TrackerFooter/>
         </>
     </Window>

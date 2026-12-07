@@ -1,4 +1,4 @@
-import { Button } from "../../../react/Button";
+import {Button} from "../../../react/Button";
 import Styles from "./LocationsTracker.module.css"
 import {useTracker} from "./useTrackerController";
 import {useTranslation} from "react-i18next";
@@ -20,6 +20,9 @@ export function LocationsTracker() {
             checkedLocations,
             allLocations
         },
+        logic: {
+            setCurrentLocation
+        },
         setCurrentTab
     } = useTracker();
 
@@ -35,6 +38,10 @@ export function LocationsTracker() {
             {availableLocations.map(location => <div className={Styles.locationLine} key={location}>
                 <span>{locationName(location)}</span>
                 <Button onClick={() => {
+                    setCurrentLocation(location);
+                    setCurrentTab("logic");
+                }}>?</Button>
+                <Button onClick={() => {
                     setCurrentDestination(loadedDataPackage?.locationParents?.[location.toString()]);
                     setCurrentTab("navigation");
                 }}>{t("findLocation")}</Button>
@@ -42,3 +49,5 @@ export function LocationsTracker() {
         </div>}
     </div>
 }
+
+

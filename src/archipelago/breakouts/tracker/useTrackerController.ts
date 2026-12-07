@@ -3,8 +3,9 @@ import { useTrackerDataPackage } from "./dataPackage";
 import {useLocationTracker} from "./locations";
 import {useArchipelagoData} from "./useArchipelagoData";
 import {useNavigationTracker} from "./navigation";
+import {useLogicTracker} from "./useLogicTracker";
 
-type TrackerTab = "locations" | "navigation" | "items";
+type TrackerTab = "locations" | "navigation" | "logic";
 
 export function useTrackerController() {
     const [currentTab, setCurrentTab] = useState<TrackerTab>("locations")
@@ -13,6 +14,7 @@ export function useTrackerController() {
     const dataPackageManager = useTrackerDataPackage(archipelagoData);
     const locations = useLocationTracker(archipelagoData, dataPackageManager);
     const navigation = useNavigationTracker(archipelagoData, dataPackageManager);
+    const logic = useLogicTracker(archipelagoData, dataPackageManager);
 
     return {
         currentTab,
@@ -22,6 +24,7 @@ export function useTrackerController() {
         dataPackageManager,
         locations,
         navigation,
+        logic
     }
 }
 

@@ -33,3 +33,4 @@ export function useNavigationTracker({}: ArchipelagoData, datapackage: TrackerDa
         locationDiscovered
     }
 }
+

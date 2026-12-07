@@ -2,6 +2,7 @@
   "tracker": "Tracker",
   "tabLocations": "Locations",
   "tabNavigation": "Navigation",
+  "tabLogic": "Logic",
   "tabItems": "Items",
   "noLocations": "No locations currently in logic",
   "locationNotDiscovered": "This location has not yet been discovered",
