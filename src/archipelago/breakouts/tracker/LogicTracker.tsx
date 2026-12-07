@@ -3,6 +3,7 @@ import Styles from "./LogicTracker.module.css";
 import {LogicalStep} from "./useLogicTracker";
 import {TrackerRuleExpression} from "./dataPackage";
 import {useMemo} from "react";
+import {useTranslation} from "react-i18next";
 
 export function LogicTracker() {
     const {
@@ -43,6 +44,8 @@ export function RuleExpression({rule}: {rule: TrackerRuleExpression}) {
         }
     } = useTracker();
 
+    const {t} = useTranslation();
+
     const reachable = useMemo(() => {
         return evaluateRule(rule)
     }, [rule]);
@@ -51,11 +54,11 @@ export function RuleExpression({rule}: {rule: TrackerRuleExpression}) {
 
     switch (rule.rule) {
         case "True_":
-            return <div className={classes}>Yes</div>
+            return <div className={classes}>{t("logicTrue")}</div>
         case "And": {
             const children = rule.children.filter(x => x.rule != "True_");
             return <div className={[Styles.booleanExpression, classes].join(" ")}>
-                <div className={Styles.operator}>AND</div>
+                <div className={Styles.operator}>{t("booleanAnd").toLocaleUpperCase()}</div>
                 <div className={Styles.expressionList}>
                     {
                         children.map(child => [
@@ -68,7 +71,7 @@ export function RuleExpression({rule}: {rule: TrackerRuleExpression}) {
         case "Or": {
             const children = rule.children.filter(x => x.rule != "False_");
             return <div className={[Styles.booleanExpression, classes].join(" ")}>
-                <div className={Styles.operator}>OR</div>
+                <div className={Styles.operator}>{t("booleanOr").toLocaleUpperCase()}</div>
                 <div className={Styles.expressionList}>
                     {
                         children.map(child => [
@@ -80,27 +83,31 @@ export function RuleExpression({rule}: {rule: TrackerRuleExpression}) {
         }
         case "HasCount": {
             const inequality = {
-                0: "exactly",
-                1: "less than",
-                2: "less than or equal to",
-                3: "more than",
-                4: "more than or equal to"
+                0: "logicItemInequalityEqual",
+                1: "logicItemInequalityLess",
+                2: "logicItemInequalityLessEqual",
+                3: "logicItemInequalityGreater",
+                4: "logicItemInequalityGreaterEqual"
             }[rule.args.inequality];
-            return <div className={classes}>Have {inequality} {rule.args.required} {rule.args.item}</div>
+            return <div className={classes}>{t(inequality, {number: rule.args.required, item: rule.args.item})}</div>
         }
-        case "CanReachRegion":{
-            return <div className={classes}>Can reach {rule.args.region_name}</div>
+        case "CanReachRegion": {
+            return <div className={classes}>{t("logicRegion", {region: rule.args.region_name})}</div>
         }
         case "Has": {
-            return <div className={classes}>Have at least {rule.args.count} {rule.args.item_name}</div>
+            if (rule.args.count == 1) {
+                return <div className={classes}>{t("logicItemCountOne", {item: rule.args.item_name})}</div>
+            } else {
+                return <div className={classes}>{t("logicItemCountMulti", {number: rule.args.count, item: rule.args.item_name})}</div>
+            }
         }
         case "False_":
-            return <div className={classes}>No</div>
+            return <div className={classes}>{t("logicFalse")}</div>
         case "CanReachLocation": {
-            return <div className={classes}>Can get to {rule.args.location_name}</div>
+            return <div className={classes}>{t("logicLocation", {location: rule.args.location_name})}</div>
         }
         case "HasStartWeapon": {
-            return <div className={classes}>Start with weapon {rule.args.weapon}</div>
+            return <div className={classes}>{t("logicStartWeapon", {weapon: rule.args.weapon})}</div>
         }
     }
 }

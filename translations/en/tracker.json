@@ -90,5 +90,19 @@
   "nav_TOWER": "Go to the tower's entrance",
   "nav_LOLLIPOP_FARM": "Go to the lollipop farm",
   "nav_VILLAGE": "Return to the Village",
-  "nav_WORLD_MAP": "Return to the World Map"
+  "nav_WORLD_MAP": "Return to the World Map",
+  "logicTrue": "True",
+  "logicFalse": "False",
+  "booleanAnd": "And",
+  "booleanOr": "Or",
+  "logicRegion": "Can reach {{region}}",
+  "logicLocation": "Can complete {{location}}",
+  "logicStartWeapon": "Start with weapon {{weapon}}",
+  "logicItemCountOne": "Have {{item}}",
+  "logicItemCountMulti": "Have {{number}} {{item}}",
+  "logicItemInequalityEqual": "Have exactly {{number}} {{item}}",
+  "logicItemInequalityLess": "Have less than {{number}} {{item}}",
+  "logicItemInequalityLessEqual": "Have less than or equal to {{number}} {{item}}",
+  "logicItemInequalityGreater": "Have greater than {{number}} {{item}}",
+  "logicItemInequalityGreaterEqual": "Have greater than or equal to {{number}} {{item}}"
 }
