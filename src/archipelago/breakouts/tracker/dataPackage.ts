@@ -18,9 +18,16 @@ interface TrackerDataPackage {
 }
 
 interface TrackerRulesDataPackage {
-    locations: Record<string, TrackerRuleExpression>
+    locations: Record<string, TrackerRuleMethodExpression>
     rooms: Record<string, TrackerRuleExpression>
 }
+
+interface TrackerRuleMethod {
+    explanation: string;
+    rule: TrackerRuleExpression;
+}
+
+type TrackerRuleMethodExpression = TrackerRuleMethod[]
 
 // type TrackerRuleExpression =
 //     // Constant Expression
@@ -147,10 +154,11 @@ function coreEvaluate(archipelagoData: ArchipelagoData, loadedDataPackage: Track
         case "CanReachRegion":
             const {region_name: room} = expression.args;
             return coreReachable(archipelagoData, loadedDataPackage, Object.entries(loadedDataPackage.regions).find(([id, name]) => name == room)![0] as ArchipelagoRoom);
-        case "CanReachLocation":
+        case "CanReachLocation": {
             const {location_name: location} = expression.args;
             const locationId = Object.entries(loadedDataPackage.locations).find(([id, name]) => name == location)[0];
-            return coreEvaluate(archipelagoData, loadedDataPackage, loadedDataPackage.rules.locations[locationId])
+            return loadedDataPackage.rules.locations[locationId].some(rule => coreEvaluate(archipelagoData, loadedDataPackage, rule.rule))
+        }
         case "HasCount":
             const {item, inequality, required: count} = expression.args;
             const itemCount =

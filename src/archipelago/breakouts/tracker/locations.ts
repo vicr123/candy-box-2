@@ -5,7 +5,15 @@ import {TrackerDataPackageManager} from "./dataPackage";
 export function useLocationTracker({missingLocations, goalConditions}: ArchipelagoData, datapackage: TrackerDataPackageManager) {
     const availableLocations = useMemo(() => {
         return missingLocations
-            .filter(location => datapackage.evaluateRule(datapackage.loadedDataPackage.rules.locations[location]))
+            .filter(location => {
+                const rules = datapackage.loadedDataPackage.rules.locations[location];
+                for (const rule of rules) {
+                    if (datapackage.evaluateRule(rule.rule)) {
+                        return true;
+                    }
+                }
+                return false;
+            })
             .filter(location => {
                 const locationParent = datapackage.loadedDataPackage?.locationParents?.[location.toString()];
                 if (!locationParent) {
