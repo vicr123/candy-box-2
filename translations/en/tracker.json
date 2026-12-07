@@ -104,5 +104,6 @@
   "logicItemInequalityLess": "Have less than {{number}} {{item}}",
   "logicItemInequalityLessEqual": "Have less than or equal to {{number}} {{item}}",
   "logicItemInequalityGreater": "Have greater than {{number}} {{item}}",
-  "logicItemInequalityGreaterEqual": "Have greater than or equal to {{number}} {{item}}"
+  "logicItemInequalityGreaterEqual": "Have greater than or equal to {{number}} {{item}}",
+  "logicTrackerFeedbackNote": "Feedback about logic in this game is always welcome!"
 }

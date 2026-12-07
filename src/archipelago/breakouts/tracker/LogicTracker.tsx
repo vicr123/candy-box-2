@@ -17,12 +17,17 @@ export function LogicTracker() {
         },
     } = useTracker();
 
+    const {t} = useTranslation();
+
     return <div className={Styles.logic}>
         <select className={Styles.selection} onChange={e => setCurrentLocation(Number(e.target.value))} value={currentLocation}>
             {Object.entries(loadedDataPackage.locations).sort((a, b) => Number(a) - Number(b)).map(([id, name]) => <option key={id} value={id}>{name}</option>)}
         </select>
         <div className={Styles.logicBody}>
             {logicalSteps.map(step => <LogicGroup key={JSON.stringify(step)} step={step} />)}
+        </div>
+        <div className={Styles.feedbackNote}>
+            {t("logicTrackerFeedbackNote")}
         </div>
     </div>
 }
