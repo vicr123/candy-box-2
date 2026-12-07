@@ -14,7 +14,7 @@ import {
     ArchipelagoItem,
     ArchipelagoItemBaseId,
     ArchipelagoLocation,
-    ArchipelagoLocationRegion
+    ArchipelagoLocationRegion, ResolvableArchipelagoLocation, resolveLocation
 } from "./ArchipelagoLocation";
 import {san, sanitiseText} from "../utils";
 import {ArchipelagoNotification} from "./ArchipelagoNotificationTray";
@@ -328,20 +328,20 @@ export namespace Archipelago {
         client.messages.say(message);
     }
 
-    export function hasLocation(location: keyof typeof ArchipelagoLocation) {
-        return client.room.allLocations.includes(ArchipelagoLocation[location]);
+    export function hasLocation(location: ResolvableArchipelagoLocation) {
+        return client.room.allLocations.includes(resolveLocation(location));
     }
 
-    export function isChecked(location: keyof typeof ArchipelagoLocation) {
-        return client.room.checkedLocations.includes(ArchipelagoLocation[location]);
+    export function isChecked(location: ResolvableArchipelagoLocation) {
+        return client.room.checkedLocations.includes(resolveLocation(location));
     }
 
     export function itemCount(item: keyof typeof ArchipelagoItem) {
         return client.items.received.filter(x => x.id == ArchipelagoItem[item] + ArchipelagoItemBaseId).length;
     }
 
-    export function check(check: keyof typeof ArchipelagoLocation) {
-        client.check(ArchipelagoLocation[check]);
+    export function check(location: ResolvableArchipelagoLocation) {
+        client.check(resolveLocation(location));
     }
 
     export async function scoutLocations(locations: (keyof typeof ArchipelagoLocation)[], shouldHint: boolean) {

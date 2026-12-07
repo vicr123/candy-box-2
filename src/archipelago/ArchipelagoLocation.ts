@@ -480,3 +480,36 @@ export const ArchipelagoItem = {
 } satisfies Record<string, number>
 
 export const ArchipelagoItemBaseId = 7665000
+
+export interface ArchipelagoDynamicLocation {
+    type: "lollipop" | "sea",
+    index: number
+}
+export type ResolvableArchipelagoLocation = keyof typeof ArchipelagoLocation | ArchipelagoDynamicLocation
+
+export function resolveLocation(location: ResolvableArchipelagoLocation) {
+    if (typeof location == "string") {
+        return ArchipelagoLocation[location];
+    } else {
+        switch (location.type) {
+            case "lollipop":
+                return 10000000 + location.index;
+            case "sea":
+                return 20000000 + location.index;
+        }
+    }
+}
+
+export function lollipopDynamicLocation(index: number) {
+    return {
+        type: "lollipop",
+        index
+    } satisfies ArchipelagoDynamicLocation
+}
+
+export function seaDynamicLocation(index: number) {
+    return {
+        type: "sea",
+        index
+    } satisfies ArchipelagoDynamicLocation
+}
