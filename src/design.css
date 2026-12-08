@@ -28,6 +28,9 @@
     --item-progression: #7f5cec;
     --item-useful: #009600;
     --item-filler: #0000FF;
+
+    --tracker-logic-reachable: #89CE00;
+    --tracker-logic-unreachable: var(--background-color);
 }
 
 body{

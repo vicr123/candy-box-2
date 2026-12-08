@@ -28,11 +28,11 @@
 }
 
 .reachable {
-    background-color: #00FF00;
+    background-color: var(--tracker-logic-reachable);
 }
 
 .notReachable {
-    background-color: var(--background-color);
+    background-color: var(--tracker-logic-unreachable);
 }
 
 .booleanExpression {
