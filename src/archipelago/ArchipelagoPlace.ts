@@ -370,6 +370,8 @@ export class ArchipelagoPlace extends Place {
 
         this.renderArea.addAsciiRealButton(Database.getText("apHintRequestNewHint"), pointsX + 6, hintPointsY, "requestNewHintButton");
         this.renderArea.addLinkCall(".requestNewHintButton", new CallbackCollection(this.requestHint.bind(this)));
+        this.renderArea.addAsciiRealButton(Database.getText("apHintRequestNewLocationHint"), pointsX + 6 + 2 + Database.getText("apHintRequestNewHint").length, hintPointsY, "requestNewLocationHintButton");
+        this.renderArea.addLinkCall(".requestNewLocationHintButton", new CallbackCollection(this.requestLocationHint.bind(this)));
         this.renderArea.drawScrollingString(this.hintError, pointsX + 6, hintCostY, 99 - pointsX + 6, false, false);
         this.renderArea.addColor(pointsX + 5, 100, hintCostY, new Color(ColorType.HEALTH_RED));
 
@@ -548,6 +550,21 @@ export class ArchipelagoPlace extends Place {
                 Archipelago.client.messages.on("userCommand", callback);
 
                 Archipelago.sendMessage(`!hint ${response}`);
+            })
+        }
+    }
+
+    private requestLocationHint() {
+        const response = prompt([Database.getText("apHintRequestNewLocationHintPrompt"), ...(Database.isTranslated() ? ["", Database.getTranslatedText("apHintRequestNewLocationHintPrompt")] : [])].join("\n"));
+        if (response) {
+            queueMicrotask(() => {
+                const callback = (message) => {
+                    this.hintError = message;
+                    Archipelago.client.messages.off("userCommand", callback);
+                }
+                Archipelago.client.messages.on("userCommand", callback);
+
+                Archipelago.sendMessage(`!hint_location ${response}`);
             })
         }
     }
