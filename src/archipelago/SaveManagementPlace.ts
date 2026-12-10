@@ -129,7 +129,7 @@ export class SaveManagementPlace extends Place {
     }
 
     private quitSaves() {
-        if (Archipelago.connectionStatus.current == "disconnected") {
+        if (Archipelago.connectionStatus.current.status == "disconnected") {
             this.getGame().setPlace(new ArchipelagoPlace(this.getGame()));
         } else {
             this.getGame().setPlace(new Save(this.getGame()));

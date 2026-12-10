@@ -32,7 +32,12 @@ import {loadGameItemText} from "../item-text/ItemText";
 declare const __LAST_TAG: string;
 declare const __COMMITS_SINCE_LAST_TAG: string;
 
-type ConnectionStatus = "disconnected" | "connecting" | "connected";
+type ConnectionStatus = {status: "disconnected" | "connecting" | "connected"} | {
+    status: "datapackage",
+    currentGame: string,
+    current: number,
+    total: number
+};
 type ArchipelagoEventTypes = "connectionStatusChanged" | "apLogUpdated" | "itemToBeProcessed" | "connectionErrorStringChanged" | "apCountdownChanged" | "expectedClientVersionChanged" | "apPageChanged" | "energyLinkUpdated" | "saveDataUpdated" | "trackerOpenChanged" | "selfGoaledChanged" | "deathLinkEnabledChanged" | "energyLinkEnabledChanged" | "textClientOpenChanged" | "messageHistoryChanged";
 export type ArchipelagoPlacePage = "backupRestore" | "connection" | "chat" | "hint" | "tracker" | "startInterstitial" | "reconfig";
 type KnownPrefixedDataStorageKey = "deathLinkEnabled" | "energyLinkEnabled";
@@ -145,7 +150,7 @@ export namespace Archipelago {
     export const goaled = createObservable(false, events, "selfGoaledChanged");
     export const messageHistory: MessageEntry[] = [];
 
-    export const connectionStatus = createObservable<ConnectionStatus>("disconnected", events, "connectionStatusChanged");
+    export const connectionStatus = createObservable<ConnectionStatus>({status:"disconnected"}, events, "connectionStatusChanged");
     export const connectionError = createObservable<string>("", events, "connectionErrorStringChanged");
     export const expectedClientVersion = createObservable("", events, "expectedClientVersionChanged");
 
@@ -162,7 +167,8 @@ export namespace Archipelago {
     export async function connect() {
         connectionError.current = "";
         try {
-            connectionStatus.current = "connecting";
+            connectionStatus.current = {status: "connecting"};
+            client.options.autoFetchDataPackage = false;
             // @ts-expect-error Slot data type is correct here
             slotData = await client.login<ArchipelagoSlotData>(apLink, apSlot, "Candy Box 2", {
                 password: apPassword,
@@ -188,7 +194,7 @@ export namespace Archipelago {
                     if (searchParams.get("do_not_redirect") == "1") {
                         connectionError.current = "apConnectErrorVersion";
                         expectedClientVersion.current = redirectVersion;
-                        connectionStatus.current = "disconnected";
+                        connectionStatus.current = {status: "disconnected"};
                         return false;
                     } else {
                         connectionError.current = "apConnectErrorVersionRedirect";
@@ -212,9 +218,30 @@ export namespace Archipelago {
 
             localSaveSlot = slotData.uuid;
 
-            for (const game of client.room.games) {
-                await loadGameItemText(game);
-            }
+            // These can run in parallel
+            await Promise.all([
+                (async () => {
+                    const games = Object.values(client.players.slots).map(slot => slot.game);
+                    for (const [game, i] of games.map((game, i) => [game, i] as const)) {
+                        console.log(`Getting datapackage for ${game} (${i} / ${games.length})`)
+                        connectionStatus.current = {
+                            status: "datapackage",
+                            current: i,
+                            currentGame: game,
+                            total: games.length,
+                        };
+                        await client.package.fetchPackage([game]);
+                    }
+                    connectionStatus.current = {
+                        status: "connecting",
+                    };
+                })(),
+                (async () => {
+                    for (const game of client.room.games) {
+                        await loadGameItemText(game);
+                    }
+                })()
+            ])
 
             await client.storage.fetch(calculatedPrefixedDataStorageKey("deathLinkEnabled"), true);
             await client.storage.fetch(calculatedPrefixedDataStorageKey("energyLinkEnabled"), true);
@@ -236,7 +263,7 @@ export namespace Archipelago {
             });
 
             client.socket.on("disconnected", () => {
-                connectionStatus.current = "disconnected";
+                connectionStatus.current = {status:"disconnected"};
                 interruptGame(true);
             })
 
@@ -244,7 +271,7 @@ export namespace Archipelago {
 
             return true;
         } catch (e) {
-            connectionStatus.current = "disconnected";
+            connectionStatus.current = {status:"disconnected"};
 
             if (e instanceof LoginError) {
                 const loginError = e as LoginError;
@@ -320,7 +347,7 @@ export namespace Archipelago {
     }
 
     export function finaliseConnection() {
-        connectionStatus.current = "connected";
+        connectionStatus.current = {status:"connected"};
         apPage.current = "chat";
     }
 
@@ -345,7 +372,7 @@ export namespace Archipelago {
     }
 
     export async function scoutLocations(locations: (keyof typeof ArchipelagoLocation)[], shouldHint: boolean) {
-        if (connectionStatus.current != "connected") {
+        if (connectionStatus.current.status != "connected") {
             return new ScoutResults([]);
         }
 
@@ -358,7 +385,7 @@ export namespace Archipelago {
     }
 
     export async function scoutRoom(item: (keyof typeof ArchipelagoLocationRegion)[], shouldHint: boolean) {
-        if (connectionStatus.current != "connected") {
+        if (connectionStatus.current.status != "connected") {
             return new ScoutResults([]);
         }
 
@@ -522,7 +549,7 @@ export namespace Archipelago {
     }
 
     export async function isRoomVisited(room: ArchipelagoEntrance) {
-        if (Archipelago.connectionStatus.current != "connected") {
+        if (Archipelago.connectionStatus.current.status != "connected") {
             return false;
         }
 

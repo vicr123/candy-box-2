@@ -383,6 +383,7 @@
     "apPassword": "Archipelago Password (Optional)",
     "apConnect": "Connect to Archipelago",
     "apStatusConnecting": "Connecting to Archipelago...",
+    "apStatusDatapackage": "Downloading game information...",
     "apDisconnect": "Disconnect from Archipelago and Reload",
     "apSend": "Send",
     "savePrompt": "This version of Candy Box 2 saves automatically every second.",

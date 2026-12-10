@@ -24,6 +24,8 @@ import {lastTag} from "../../versioning";
 import {Cfg} from "../main/Cfg";
 import {QuestLogMessage} from "../main/QuestLogMessage";
 import {sanitiseText} from "../utils";
+import {Bar} from "../main/Bar";
+import {BarType} from "../main/BarType";
 
 declare const __COMMITS_SINCE_LAST_TAG: string;
 
@@ -48,6 +50,8 @@ const hintStatuses = {
 export class ArchipelagoPlace extends Place {
     // The render area
     private renderArea: RenderArea = new RenderArea();
+
+    private datapackageProgress: Bar;
 
     private isBetaWarningAcknowledged = false;
     private isAcknowledgementRequiredError = false;
@@ -83,6 +87,9 @@ export class ArchipelagoPlace extends Place {
     constructor(game: Game){
         super(game);
 
+        this.datapackageProgress = new Bar(BarType.UNICOLOR_HEALTH)
+        this.datapackageProgress.resize(100, 1);
+
         // Resize
         this.resize();
 
@@ -94,7 +101,7 @@ export class ArchipelagoPlace extends Place {
         Archipelago.events.on("expectedClientVersionChanged", this.externalUpdate.bind(this));
         Archipelago.events.on("apPageChanged", this.externalUpdate.bind(this));
         Archipelago.events.on("connectionStatusChanged", () => {
-            if (Archipelago.connectionStatus.current == "connected") {
+            if (Archipelago.connectionStatus.current.status == "connected") {
                 if (!Saving.loadBool("statusBarUnlockedAp")) {
                     // Initial setup complete - start the game by going to the candy box
                     game.goToCandyBox();
@@ -151,7 +158,6 @@ export class ArchipelagoPlace extends Place {
     }
 
     private externalUpdate() {
-
         this.update();
         this.getGame().updatePlace();
     }
@@ -179,7 +185,7 @@ export class ArchipelagoPlace extends Place {
 
         let y = 7;
         let x = 0;
-        if (Archipelago.connectionStatus.current == "connected") {
+        if (Archipelago.connectionStatus.current.status == "connected") {
             for (const tab of this.tabs) {
                 const text = Database.getText(tab.text)
                 const translatedText = Database.getTranslatedText(tab.text)
@@ -243,7 +249,7 @@ export class ArchipelagoPlace extends Place {
         this.renderArea.drawString(Database.getText("apPassword"), 7, y + 10);
         this.renderArea.drawString(Database.getTranslatedText("apPassword"), 7 + 35, y + 10, true);
 
-        if (Archipelago.connectionStatus.current == "disconnected") {
+        if (Archipelago.connectionStatus.current.status == "disconnected") {
             this.renderArea.addSimpleInput(10, 40, y + 2, new CallbackCollection(this.changeApUrl.bind(this)), "apUrl", Archipelago.apLink, false);
             this.renderArea.addSimpleInput(10, 40, y + 7, new CallbackCollection(this.changeApSlot.bind(this)), "apSlot", Archipelago.apSlot, false);
             this.renderArea.addSimpleInput(10, 40, y + 12, new CallbackCollection(this.changeApPassword.bind(this)), "apPassword", Archipelago.apPassword, false);
@@ -253,7 +259,7 @@ export class ArchipelagoPlace extends Place {
             this.renderArea.drawString([...Archipelago.apPassword].map(() => "*").join(""), 10, 7 + 12);
         }
 
-        switch (Archipelago.connectionStatus.current) {
+        switch (Archipelago.connectionStatus.current.status) {
             case "disconnected":
                 this.renderArea.addAsciiRealButton(Database.getText("apConnect"), 7, y + 15, "apConnect", Database.getTranslatedText("apConnect"));
                 this.renderArea.addLinkCall(".apConnect", new CallbackCollection(this.connectToAp.bind(this)));
@@ -277,6 +283,15 @@ export class ArchipelagoPlace extends Place {
                 this.renderArea.drawString(Database.getText("apStatusConnecting"), 7, y + 15);
                 this.renderArea.drawString(Database.getTranslatedText("apStatusConnecting"), 7 + 32, y + 15, true);
                 break;
+            case "datapackage": {
+                const progress = Archipelago.connectionStatus.current;
+                this.renderArea.drawString(Database.getText("apStatusDatapackage"), 7, y + 15);
+                this.renderArea.drawString(Database.getTranslatedText("apStatusDatapackage"), 7 + 32, y + 15, true);
+
+                this.datapackageProgress.update(progress.current / progress.total, `${progress.currentGame} (${progress.current} / ${progress.total})`);
+                this.renderArea.drawArea(this.datapackageProgress, 0, y + 17);
+                break;
+            }
             case "connected":
                 this.renderArea.addAsciiRealButton(Database.getText("apDisconnect"), 7, y + 15, "apDisconnect", Database.getTranslatedText("apDisconnect"));
                 this.renderArea.addLinkCall(".apDisconnect", new CallbackCollection(this.disconnectFromAp.bind(this)));

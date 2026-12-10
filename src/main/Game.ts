@@ -680,7 +680,7 @@ export class Game{
     }
     
     public updateStatusBar(reAdd: boolean = false): void{
-        if (Archipelago.connectionStatus.current != "connected" && (!this.place || this.place.isArchipelagoPlace())) {
+        if (Archipelago.connectionStatus.current.status != "connected" && (!this.place || this.place.isArchipelagoPlace())) {
             // Don't show the status bar right now
             return;
         }
@@ -1137,7 +1137,7 @@ export class Game{
     
     private oneSecondMethod(): void{
         // If we're not connected to Archipelago, we pause the game
-        if (Archipelago.connectionStatus.current != "connected") return;
+        if (Archipelago.connectionStatus.current.status != "connected") return;
 
         // Our methods
         this.player.magicHealthRegain();

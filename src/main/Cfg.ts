@@ -205,7 +205,7 @@ export class Cfg extends Place{
         this.drawConfigurationText(0, 0);
 
         let yAdd = 0;
-        if (Archipelago.connectionStatus.current == "disconnected") {
+        if (Archipelago.connectionStatus.current.status == "disconnected") {
             this.renderArea.addAsciiRealButton(Database.getText("back"), 0, 8, "backButton", Database.getTranslatedText("back"));
             this.renderArea.addLinkCall(".backButton", new CallbackCollection(this.quitCfg.bind(this)));
             yAdd = 2;

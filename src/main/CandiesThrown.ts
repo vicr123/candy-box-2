@@ -269,9 +269,9 @@ export class CandiesThrown extends Resource{
         this.game = game;
 
         Archipelago.events.on("connectionStatusChanged", () => {
-            if (Archipelago.connectionStatus.current == "connected") {
+            if (Archipelago.connectionStatus.current.status == "connected") {
                 queueMicrotask(() => {
-                    Archipelago.scoutRoom(["CANDY_BOX"]).then(results => {
+                    Archipelago.scoutRoom(["CANDY_BOX"], false).then(results => {
                         this.item = results.findItem("DISAPPOINTED_EMOTE_CHOCOLATE_BAR");
                         game.updatePlace();
                     });
