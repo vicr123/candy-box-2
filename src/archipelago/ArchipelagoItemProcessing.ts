@@ -19,9 +19,14 @@ Archipelago.client.items.on("itemsReceived", async (items, startingIndex) => {
 });
 
 export class ArchipelagoItemProcessing {
+    processedItems: Item[];
+
     constructor(game: Game) {
+        this.processedItems = [];
         Archipelago.events.on("itemToBeProcessed", (item: Item) => {
             if (item.receiver.name != Archipelago.client.name) return;
+
+            this.processedItems.push(item);
 
             const itemKey = Object.keys(ArchipelagoItem).find(x => ArchipelagoItem[x] == item.id - ArchipelagoItemBaseId) as keyof typeof ArchipelagoItem;
             grantArchipelagoItem(game, itemKey)

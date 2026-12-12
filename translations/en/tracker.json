@@ -105,5 +105,8 @@
   "logicItemInequalityLessEqual": "Have less than or equal to {{number}} {{item}}",
   "logicItemInequalityGreater": "Have greater than {{number}} {{item}}",
   "logicItemInequalityGreaterEqual": "Have greater than or equal to {{number}} {{item}}",
-  "logicTrackerFeedbackNote": "Feedback about logic in this game is always welcome!"
+  "logicTrackerFeedbackNote": "Feedback about logic in this game is always welcome!",
+  "textClient": "Text Client",
+  "resume": "While you were gone...",
+  "resumeText": "While you were gone, here's what you received:"
 }

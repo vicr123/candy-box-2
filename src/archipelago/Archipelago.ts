@@ -38,7 +38,7 @@ type ConnectionStatus = {status: "disconnected" | "connecting" | "connected"} | 
     current: number,
     total: number
 };
-type ArchipelagoEventTypes = "connectionStatusChanged" | "apLogUpdated" | "itemToBeProcessed" | "connectionErrorStringChanged" | "apCountdownChanged" | "expectedClientVersionChanged" | "apPageChanged" | "energyLinkUpdated" | "saveDataUpdated" | "trackerOpenChanged" | "selfGoaledChanged" | "deathLinkEnabledChanged" | "energyLinkEnabledChanged" | "textClientOpenChanged" | "messageHistoryChanged";
+type ArchipelagoEventTypes = "connectionStatusChanged" | "apLogUpdated" | "itemToBeProcessed" | "connectionErrorStringChanged" | "apCountdownChanged" | "expectedClientVersionChanged" | "apPageChanged" | "energyLinkUpdated" | "saveDataUpdated" | "trackerOpenChanged" | "selfGoaledChanged" | "deathLinkEnabledChanged" | "energyLinkEnabledChanged" | "textClientOpenChanged" | "messageHistoryChanged" | "resumeOpenChanged" | "resumeItemsChanged";
 export type ArchipelagoPlacePage = "backupRestore" | "connection" | "chat" | "hint" | "tracker" | "startInterstitial" | "reconfig";
 type KnownPrefixedDataStorageKey = "deathLinkEnabled" | "energyLinkEnabled";
 
@@ -89,16 +89,24 @@ interface ArchipelagoSlotData {
     goalConditions: GoalConditions[]
 }
 
-function createObservable<T>(initialValue: T, eventEmitter: EventEmitter<ArchipelagoEventTypes>, event: ArchipelagoEventTypes) {
+export function createObservable<T>(initialValue: T, eventEmitter: EventEmitter<ArchipelagoEventTypes>, event: ArchipelagoEventTypes) {
     let observable = {
-        current: initialValue
+        current: initialValue,
+        event: event
     };
 
     return new Proxy(observable, {
-        get(target: { current: T }, p: string | symbol, receiver: any): any {
+        get(target: { current: T, event: ArchipelagoEventTypes }, prop: string | symbol, receiver: any): any {
+            if (prop == "event") {
+                return target.event;
+            }
             return target.current;
         },
-        set(target: { current: T }, p: string | symbol, newValue: any, receiver: any): boolean {
+        set(target: { current: T, event: ArchipelagoEventTypes }, prop: string | symbol, newValue: any, receiver: any): boolean {
+            if (prop == "event") {
+                throw new Error();
+            }
+
             queueMicrotask(() => eventEmitter.emit(event, newValue))
             target.current = newValue;
             return true;
@@ -156,6 +164,9 @@ export namespace Archipelago {
 
     export const trackerOpen = createObservable(false, events, "trackerOpenChanged");
     export const textClientOpen = createObservable(false, events, "textClientOpenChanged");
+    export const resumeOpen = createObservable(false, events, "resumeOpenChanged");
+
+    export const resumeItems = createObservable<Item[]>([], events, "resumeItemsChanged");
 
     export let apPage = createObservable<ArchipelagoPlacePage>("connection", events, "apPageChanged");
 

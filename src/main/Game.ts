@@ -184,6 +184,9 @@ export class Game{
     // Status bar
     private statusBar: StatusBar;
     private apNotificationDrawer: ArchipelagoNotificationDrawer;
+    private itemProcessing: ArchipelagoItemProcessing;
+
+    private firstOneSecondMethod: boolean;
     
     // Base resources
     private candies: Candies;
@@ -283,10 +286,11 @@ export class Game{
         this.updateStatusBar();
         
         // We launch timeouts & intervals methods
+        this.firstOneSecondMethod = true;
         this.oneSecondIntervalId = window.setInterval(this.oneSecondMethod.bind(this), 1000);
         window.setTimeout(this.questMethod.bind(this), 100);
 
-        new ArchipelagoItemProcessing(this);
+        this.itemProcessing = new ArchipelagoItemProcessing(this);
 
         Saving.game = this;
     }
@@ -1138,6 +1142,15 @@ export class Game{
     private oneSecondMethod(): void{
         // If we're not connected to Archipelago, we pause the game
         if (Archipelago.connectionStatus.current.status != "connected") return;
+
+        if (this.firstOneSecondMethod) {
+            const processedItems = this.itemProcessing.processedItems;
+            if (processedItems.length > 0) {
+                Archipelago.resumeItems.current = processedItems;
+                Archipelago.resumeOpen.current = true;
+            }
+            this.firstOneSecondMethod = false;
+        }
 
         // Our methods
         this.player.magicHealthRegain();

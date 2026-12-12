@@ -5,12 +5,15 @@ import Styles from "./TextClient.module.css";
 import {MessageNode} from "archipelago.js";
 import {executeArchipelagoCommand} from "../../ArchipelagoCommandEngine";
 import {Button} from "../../../react/Button";
+import {useTranslation} from "react-i18next";
 
 export function TextClientWindow() {
     const [message, setMessage] = useState("")
     const [messageHistory, setMessageHistory] = useState([...Archipelago.messageHistory]);
     const textAreaRef = useRef<HTMLDivElement>(null);
     const textAreaAtBottom = useRef(true);
+
+    const {t} = useTranslation();
 
     useEffect(() => {
         const messageHistoryChangedListener = () => {
@@ -57,7 +60,7 @@ export function TextClientWindow() {
         }
     }, [messageHistory])
 
-    return <Window title={"Text Client"} onClose={() => Archipelago.textClientOpen.current = false} initialWidth={600} initialHeight={400}>
+    return <Window title={t("textClient")} onClose={() => Archipelago.textClientOpen.current = false} initialWidth={600} initialHeight={400}>
         <div className={Styles.textArea} ref={textAreaRef} onScroll={checkScroll}>
             <div style={{flexGrow: 1}} />
             {messageHistory.map((message, idx) => <MessageItem nodes={message} key={`${idx}-${message.grouping}`} />)}
