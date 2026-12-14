@@ -885,7 +885,7 @@
       ],
       "103": [
         {
-          "explanation": "Requires a nontrivial amount of candies to purchase",
+          "explanation": "Requires that you have enough a significant amount of candy production to purchase",
           "rule": {
             "rule": "And",
             "options": [],
@@ -953,7 +953,7 @@
       ],
       "105": [
         {
-          "explanation": "Requires a significant amount of candies to purchase",
+          "explanation": "Requires that you have enough a significant amount of candy production to purchase",
           "rule": {
             "rule": "And",
             "options": [],
@@ -1069,7 +1069,7 @@
       ],
       "2800": [
         {
-          "explanation": "TODO",
+          "explanation": "Available once iron axe is purchased, requires that you have enough a significant amount of candy production to purchase",
           "rule": {
             "rule": "And",
             "options": [],
@@ -1136,7 +1136,7 @@
       ],
       "2900": [
         {
-          "explanation": "TODO",
+          "explanation": "Available once polished silver sword is purchased, requires that you have enough a significant amount of candy production to purchase and that the cave is accessible",
           "rule": {
             "rule": "And",
             "options": [],
@@ -1213,7 +1213,7 @@
       ],
       "3000": [
         {
-          "explanation": "TODO",
+          "explanation": "Available once lightweight body armour is purchased, requires that you have enough a significant amount of candy production to purchase and that the dragon is accessible",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2126,7 +2126,7 @@
       ],
       "10000009": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2156,7 +2156,7 @@
       ],
       "10000010": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2186,7 +2186,7 @@
       ],
       "10000011": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2216,7 +2216,7 @@
       ],
       "10000012": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2246,7 +2246,7 @@
       ],
       "10000013": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2276,7 +2276,7 @@
       ],
       "10000014": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2306,7 +2306,7 @@
       ],
       "10000015": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2336,7 +2336,7 @@
       ],
       "10000016": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2366,7 +2366,7 @@
       ],
       "10000017": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2396,7 +2396,7 @@
       ],
       "10000018": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2426,7 +2426,7 @@
       ],
       "10000019": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2456,7 +2456,7 @@
       ],
       "10000020": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2486,7 +2486,7 @@
       ],
       "10000021": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2516,7 +2516,7 @@
       ],
       "10000022": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2546,7 +2546,7 @@
       ],
       "10000023": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2576,7 +2576,7 @@
       ],
       "10000024": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2606,7 +2606,7 @@
       ],
       "10000025": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2636,7 +2636,7 @@
       ],
       "10000026": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2666,7 +2666,7 @@
       ],
       "10000027": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2696,7 +2696,7 @@
       ],
       "10000028": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2726,7 +2726,7 @@
       ],
       "10000029": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2756,7 +2756,7 @@
       ],
       "10000030": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2786,7 +2786,7 @@
       ],
       "10000031": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2816,7 +2816,7 @@
       ],
       "10000032": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2846,7 +2846,7 @@
       ],
       "10000033": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2876,7 +2876,7 @@
       ],
       "10000034": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2906,7 +2906,7 @@
       ],
       "10000035": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2936,7 +2936,7 @@
       ],
       "10000036": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2966,7 +2966,7 @@
       ],
       "10000037": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -2996,7 +2996,7 @@
       ],
       "10000038": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3026,7 +3026,7 @@
       ],
       "10000039": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3056,7 +3056,7 @@
       ],
       "10000040": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3086,7 +3086,7 @@
       ],
       "10000041": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3116,7 +3116,7 @@
       ],
       "10000042": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3146,7 +3146,7 @@
       ],
       "10000043": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3176,7 +3176,7 @@
       ],
       "10000044": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3206,7 +3206,7 @@
       ],
       "10000045": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3236,7 +3236,7 @@
       ],
       "10000046": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3266,7 +3266,7 @@
       ],
       "10000047": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3296,7 +3296,7 @@
       ],
       "10000048": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3326,7 +3326,7 @@
       ],
       "10000049": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3356,7 +3356,7 @@
       ],
       "10000050": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3386,7 +3386,7 @@
       ],
       "10000051": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3416,7 +3416,7 @@
       ],
       "10000052": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3446,7 +3446,7 @@
       ],
       "10000053": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3476,7 +3476,7 @@
       ],
       "10000054": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3506,7 +3506,7 @@
       ],
       "10000055": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3536,7 +3536,7 @@
       ],
       "10000056": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3566,7 +3566,7 @@
       ],
       "10000057": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3596,7 +3596,7 @@
       ],
       "10000058": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3626,7 +3626,7 @@
       ],
       "10000059": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3656,7 +3656,7 @@
       ],
       "10000060": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3686,7 +3686,7 @@
       ],
       "10000061": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3716,7 +3716,7 @@
       ],
       "10000062": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3746,7 +3746,7 @@
       ],
       "10000063": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3776,7 +3776,7 @@
       ],
       "10000064": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3806,7 +3806,7 @@
       ],
       "10000065": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3836,7 +3836,7 @@
       ],
       "10000066": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3866,7 +3866,7 @@
       ],
       "10000067": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3896,7 +3896,7 @@
       ],
       "10000068": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3926,7 +3926,7 @@
       ],
       "10000069": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3956,7 +3956,7 @@
       ],
       "10000070": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -3986,7 +3986,7 @@
       ],
       "10000071": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4016,7 +4016,7 @@
       ],
       "10000072": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4046,7 +4046,7 @@
       ],
       "10000073": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4076,7 +4076,7 @@
       ],
       "10000074": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4106,7 +4106,7 @@
       ],
       "10000075": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4136,7 +4136,7 @@
       ],
       "10000076": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4166,7 +4166,7 @@
       ],
       "10000077": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4196,7 +4196,7 @@
       ],
       "10000078": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4226,7 +4226,7 @@
       ],
       "10000079": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4256,7 +4256,7 @@
       ],
       "10000080": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4286,7 +4286,7 @@
       ],
       "10000081": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4316,7 +4316,7 @@
       ],
       "10000082": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4346,7 +4346,7 @@
       ],
       "10000083": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4376,7 +4376,7 @@
       ],
       "10000084": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4406,7 +4406,7 @@
       ],
       "10000085": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4436,7 +4436,7 @@
       ],
       "10000086": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4466,7 +4466,7 @@
       ],
       "10000087": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4496,7 +4496,7 @@
       ],
       "10000088": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4526,7 +4526,7 @@
       ],
       "10000089": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4556,7 +4556,7 @@
       ],
       "10000090": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4586,7 +4586,7 @@
       ],
       "10000091": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4616,7 +4616,7 @@
       ],
       "10000092": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4646,7 +4646,7 @@
       ],
       "10000093": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4676,7 +4676,7 @@
       ],
       "10000094": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4706,7 +4706,7 @@
       ],
       "10000095": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4736,7 +4736,7 @@
       ],
       "10000096": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4766,7 +4766,7 @@
       ],
       "10000097": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4796,7 +4796,7 @@
       ],
       "10000098": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4826,7 +4826,7 @@
       ],
       "10000099": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4856,7 +4856,7 @@
       ],
       "10000100": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for modest production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4886,7 +4886,7 @@
       ],
       "10001000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -4943,7 +4943,7 @@
       ],
       "10002000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5000,7 +5000,7 @@
       ],
       "10003000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5057,7 +5057,7 @@
       ],
       "10004000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5114,7 +5114,7 @@
       ],
       "10005000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5171,7 +5171,7 @@
       ],
       "10006000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5228,7 +5228,7 @@
       ],
       "10007000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5285,7 +5285,7 @@
       ],
       "10008000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5342,7 +5342,7 @@
       ],
       "10009000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5399,7 +5399,7 @@
       ],
       "10010000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5456,7 +5456,7 @@
       ],
       "10011000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5513,7 +5513,7 @@
       ],
       "10012000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5570,7 +5570,7 @@
       ],
       "10013000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5627,7 +5627,7 @@
       ],
       "10014000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5684,7 +5684,7 @@
       ],
       "10015000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5741,7 +5741,7 @@
       ],
       "10016000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5798,7 +5798,7 @@
       ],
       "10017000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5855,7 +5855,7 @@
       ],
       "10018000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5912,7 +5912,7 @@
       ],
       "10019000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -5969,7 +5969,7 @@
       ],
       "10020000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6026,7 +6026,7 @@
       ],
       "10021000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6083,7 +6083,7 @@
       ],
       "10022000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6140,7 +6140,7 @@
       ],
       "10023000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6197,7 +6197,7 @@
       ],
       "10024000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6254,7 +6254,7 @@
       ],
       "10025000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6311,7 +6311,7 @@
       ],
       "10026000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6368,7 +6368,7 @@
       ],
       "10027000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6425,7 +6425,7 @@
       ],
       "10028000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6482,7 +6482,7 @@
       ],
       "10029000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6539,7 +6539,7 @@
       ],
       "10030000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6596,7 +6596,7 @@
       ],
       "10031000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6653,7 +6653,7 @@
       ],
       "10032000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6710,7 +6710,7 @@
       ],
       "10033000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6767,7 +6767,7 @@
       ],
       "10034000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6824,7 +6824,7 @@
       ],
       "10035000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6881,7 +6881,7 @@
       ],
       "10036000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6938,7 +6938,7 @@
       ],
       "10037000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -6995,7 +6995,7 @@
       ],
       "10038000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7052,7 +7052,7 @@
       ],
       "10039000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7109,7 +7109,7 @@
       ],
       "10040000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7166,7 +7166,7 @@
       ],
       "10041000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7223,7 +7223,7 @@
       ],
       "10042000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7280,7 +7280,7 @@
       ],
       "10043000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7337,7 +7337,7 @@
       ],
       "10044000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7394,7 +7394,7 @@
       ],
       "10045000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7451,7 +7451,7 @@
       ],
       "10046000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7508,7 +7508,7 @@
       ],
       "10047000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7565,7 +7565,7 @@
       ],
       "10048000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7622,7 +7622,7 @@
       ],
       "10049000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7679,7 +7679,7 @@
       ],
       "10050000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7736,7 +7736,7 @@
       ],
       "10051000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7793,7 +7793,7 @@
       ],
       "10052000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7850,7 +7850,7 @@
       ],
       "10053000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7907,7 +7907,7 @@
       ],
       "10054000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -7964,7 +7964,7 @@
       ],
       "10055000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8021,7 +8021,7 @@
       ],
       "10056000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8078,7 +8078,7 @@
       ],
       "10057000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8135,7 +8135,7 @@
       ],
       "10058000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8192,7 +8192,7 @@
       ],
       "10059000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8249,7 +8249,7 @@
       ],
       "10060000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8306,7 +8306,7 @@
       ],
       "10061000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8363,7 +8363,7 @@
       ],
       "10062000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8420,7 +8420,7 @@
       ],
       "10063000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8477,7 +8477,7 @@
       ],
       "10064000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8534,7 +8534,7 @@
       ],
       "10065000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8591,7 +8591,7 @@
       ],
       "10066000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8648,7 +8648,7 @@
       ],
       "10067000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8705,7 +8705,7 @@
       ],
       "10068000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8762,7 +8762,7 @@
       ],
       "10069000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8819,7 +8819,7 @@
       ],
       "10070000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8876,7 +8876,7 @@
       ],
       "10071000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8933,7 +8933,7 @@
       ],
       "10072000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -8990,7 +8990,7 @@
       ],
       "10073000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9047,7 +9047,7 @@
       ],
       "10074000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9104,7 +9104,7 @@
       ],
       "10075000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9161,7 +9161,7 @@
       ],
       "10076000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9218,7 +9218,7 @@
       ],
       "10077000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9275,7 +9275,7 @@
       ],
       "10078000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9332,7 +9332,7 @@
       ],
       "10079000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9389,7 +9389,7 @@
       ],
       "10080000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9446,7 +9446,7 @@
       ],
       "10081000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9503,7 +9503,7 @@
       ],
       "10082000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9560,7 +9560,7 @@
       ],
       "10083000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9617,7 +9617,7 @@
       ],
       "10084000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9674,7 +9674,7 @@
       ],
       "10085000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9731,7 +9731,7 @@
       ],
       "10086000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9788,7 +9788,7 @@
       ],
       "10087000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9845,7 +9845,7 @@
       ],
       "10088000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9902,7 +9902,7 @@
       ],
       "10089000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -9959,7 +9959,7 @@
       ],
       "10090000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -10016,7 +10016,7 @@
       ],
       "10091000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -10073,7 +10073,7 @@
       ],
       "10092000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -10130,7 +10130,7 @@
       ],
       "10093000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -10187,7 +10187,7 @@
       ],
       "10094000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -10244,7 +10244,7 @@
       ],
       "10095000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -10301,7 +10301,7 @@
       ],
       "10096000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -10358,7 +10358,7 @@
       ],
       "10097000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -10415,7 +10415,7 @@
       ],
       "10098000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -10472,7 +10472,7 @@
       ],
       "10099000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that enough lollipops are planted in the lollipop farm for significant production",
           "rule": {
             "rule": "And",
             "options": [],
@@ -11475,7 +11475,7 @@
       ],
       "1900": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you are strong enough to defeat the Octopus King",
           "rule": {
             "rule": "And",
             "options": [],
@@ -11717,7 +11717,7 @@
       ],
       "2000": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you are strong enough to defeat the Naked Monkey Wizard",
           "rule": {
             "rule": "And",
             "options": [],
@@ -12026,7 +12026,7 @@
       ],
       "4500": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you have enough stamina to survive the first bits of the sea",
           "rule": {
             "rule": "And",
             "options": [],
@@ -12332,7 +12332,7 @@
       ],
       "4501": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you have enough stamina to survive the first bits of the sea",
           "rule": {
             "rule": "And",
             "options": [],
@@ -12638,7 +12638,7 @@
       ],
       "4502": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you are strong enough to survive until the Red Shark spawns",
           "rule": {
             "rule": "And",
             "options": [],
@@ -13044,7 +13044,7 @@
       ],
       "4503": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you are strong enough to survive until the Green Shark spawns",
           "rule": {
             "rule": "And",
             "options": [],
@@ -13493,7 +13493,7 @@
       ],
       "4504": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "And",
             "options": [],
@@ -13978,7 +13978,7 @@
       ],
       "20000050": [
         {
-          "explanation": "Can travel this far if you are expected to check any sea locations",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -13993,7 +13993,7 @@
       ],
       "20000100": [
         {
-          "explanation": "Can travel this far if you are expected to check any sea locations",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14008,7 +14008,7 @@
       ],
       "20000150": [
         {
-          "explanation": "Can travel this far if you are expected to check any sea locations",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14023,7 +14023,7 @@
       ],
       "20000200": [
         {
-          "explanation": "Can travel this far if you are expected to check any sea locations",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14038,7 +14038,7 @@
       ],
       "20000250": [
         {
-          "explanation": "Can travel this far if you are expected to check any sea locations",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14053,7 +14053,7 @@
       ],
       "20000300": [
         {
-          "explanation": "Can travel this far if you are expected to get the green fin",
+          "explanation": "Requires that you are strong enough to survive until the Green Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14068,7 +14068,7 @@
       ],
       "20000350": [
         {
-          "explanation": "Can travel this far if you are expected to get the green fin",
+          "explanation": "Requires that you are strong enough to survive until the Green Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14083,7 +14083,7 @@
       ],
       "20000400": [
         {
-          "explanation": "Can travel this far if you are expected to get the green fin",
+          "explanation": "Requires that you are strong enough to survive until the Green Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14098,7 +14098,7 @@
       ],
       "20000450": [
         {
-          "explanation": "Can travel this far if you are expected to get the green fin",
+          "explanation": "Requires that you are strong enough to survive until the Green Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14113,7 +14113,7 @@
       ],
       "20000500": [
         {
-          "explanation": "Can travel this far if you are expected to get the green fin",
+          "explanation": "Requires that you are strong enough to survive until the Green Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14128,7 +14128,7 @@
       ],
       "20000550": [
         {
-          "explanation": "Can travel this far if you are expected to get the green fin",
+          "explanation": "Requires that you are strong enough to survive until the Green Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14143,7 +14143,7 @@
       ],
       "20000600": [
         {
-          "explanation": "Can travel this far if you are expected to get the green fin",
+          "explanation": "Requires that you are strong enough to survive until the Green Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14158,7 +14158,7 @@
       ],
       "20000650": [
         {
-          "explanation": "Can travel this far if you are expected to get the green fin",
+          "explanation": "Requires that you are strong enough to survive until the Green Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14173,7 +14173,7 @@
       ],
       "20000700": [
         {
-          "explanation": "Can travel this far if you are expected to get the green fin",
+          "explanation": "Requires that you are strong enough to survive until the Green Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14188,7 +14188,7 @@
       ],
       "20000750": [
         {
-          "explanation": "Can travel this far if you are expected to get the green fin",
+          "explanation": "Requires that you are strong enough to survive until the Green Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14203,7 +14203,7 @@
       ],
       "20000800": [
         {
-          "explanation": "Can travel this far if you are expected to get the green fin",
+          "explanation": "Requires that you are strong enough to survive until the Green Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14218,7 +14218,7 @@
       ],
       "20000850": [
         {
-          "explanation": "Can travel this far if you are expected to get the green fin",
+          "explanation": "Requires that you are strong enough to survive until the Green Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14233,7 +14233,7 @@
       ],
       "20000900": [
         {
-          "explanation": "Can travel this far if you are expected to get the green fin",
+          "explanation": "Requires that you are strong enough to survive until the Green Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14248,7 +14248,7 @@
       ],
       "20000950": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14263,7 +14263,7 @@
       ],
       "20001000": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14278,7 +14278,7 @@
       ],
       "20001050": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14293,7 +14293,7 @@
       ],
       "20001100": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14308,7 +14308,7 @@
       ],
       "20001150": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14323,7 +14323,7 @@
       ],
       "20001200": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14338,7 +14338,7 @@
       ],
       "20001250": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14353,7 +14353,7 @@
       ],
       "20001300": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14368,7 +14368,7 @@
       ],
       "20001350": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14383,7 +14383,7 @@
       ],
       "20001400": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14398,7 +14398,7 @@
       ],
       "20001450": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14413,7 +14413,7 @@
       ],
       "20001500": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14428,7 +14428,7 @@
       ],
       "20001550": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14443,7 +14443,7 @@
       ],
       "20001600": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14458,7 +14458,7 @@
       ],
       "20001650": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14473,7 +14473,7 @@
       ],
       "20001700": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14488,7 +14488,7 @@
       ],
       "20001750": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14503,7 +14503,7 @@
       ],
       "20001800": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14518,7 +14518,7 @@
       ],
       "20001850": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14533,7 +14533,7 @@
       ],
       "20001900": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14548,7 +14548,7 @@
       ],
       "20001950": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14563,7 +14563,7 @@
       ],
       "20002000": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14578,7 +14578,7 @@
       ],
       "20002050": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14593,7 +14593,7 @@
       ],
       "20002100": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14608,7 +14608,7 @@
       ],
       "20002150": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14623,7 +14623,7 @@
       ],
       "20002200": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14638,7 +14638,7 @@
       ],
       "20002250": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14653,7 +14653,7 @@
       ],
       "20002300": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14668,7 +14668,7 @@
       ],
       "20002350": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14683,7 +14683,7 @@
       ],
       "20002400": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14698,7 +14698,7 @@
       ],
       "20002450": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14713,7 +14713,7 @@
       ],
       "20002500": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14728,7 +14728,7 @@
       ],
       "20002550": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14743,7 +14743,7 @@
       ],
       "20002600": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14758,7 +14758,7 @@
       ],
       "20002650": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14773,7 +14773,7 @@
       ],
       "20002700": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14788,7 +14788,7 @@
       ],
       "20002750": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14803,7 +14803,7 @@
       ],
       "20002800": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14818,7 +14818,7 @@
       ],
       "20002850": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14833,7 +14833,7 @@
       ],
       "20002900": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14848,7 +14848,7 @@
       ],
       "20002950": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14863,7 +14863,7 @@
       ],
       "20003000": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14878,7 +14878,7 @@
       ],
       "20003050": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14893,7 +14893,7 @@
       ],
       "20003100": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14908,7 +14908,7 @@
       ],
       "20003150": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14923,7 +14923,7 @@
       ],
       "20003200": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14938,7 +14938,7 @@
       ],
       "20003250": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14953,7 +14953,7 @@
       ],
       "20003300": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14968,7 +14968,7 @@
       ],
       "20003350": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14983,7 +14983,7 @@
       ],
       "20003400": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -14998,7 +14998,7 @@
       ],
       "20003450": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -15013,7 +15013,7 @@
       ],
       "20003500": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -15028,7 +15028,7 @@
       ],
       "20003550": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -15043,7 +15043,7 @@
       ],
       "20003600": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -15058,7 +15058,7 @@
       ],
       "20003650": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -15073,7 +15073,7 @@
       ],
       "20003700": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -15088,7 +15088,7 @@
       ],
       "20003750": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -15103,7 +15103,7 @@
       ],
       "20003800": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -15118,7 +15118,7 @@
       ],
       "20003850": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -15133,7 +15133,7 @@
       ],
       "20003900": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -15148,7 +15148,7 @@
       ],
       "20003950": [
         {
-          "explanation": "Can travel this far if you are expected to get the purple fin",
+          "explanation": "Requires that you are strong enough to survive until the Purple Shark spawns",
           "rule": {
             "rule": "CanReachLocation",
             "options": [],
@@ -15163,7 +15163,7 @@
       ],
       "1400": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you are strong enough to defeat the enemies in the forest",
           "rule": {
             "rule": "And",
             "options": [],
@@ -15359,7 +15359,7 @@
       ],
       "3700": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you are strong enough to defeat a Tribal Warrior and can also escape the hole if you get trapped",
           "rule": {
             "rule": "And",
             "options": [],
@@ -15579,7 +15579,7 @@
       ],
       "3701": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you can jump to the chest and can also escape the hole if you get trapped",
           "rule": {
             "rule": "And",
             "options": [],
@@ -15698,7 +15698,7 @@
           }
         },
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you can brew an antigrav potion to float over the top of the spikes leading to the chest, and have a way to escape",
           "rule": {
             "rule": "And",
             "options": [],
@@ -15841,7 +15841,7 @@
       ],
       "3702": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you can jump to the chest",
           "rule": {
             "rule": "Or",
             "options": [],
@@ -15903,7 +15903,7 @@
       ],
       "3703": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you can fit in the pipe leading to the chest, and have a way to escape",
           "rule": {
             "rule": "And",
             "options": [],
@@ -15992,7 +15992,7 @@
       ],
       "3704": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you are strong enough to defeat the Tribal Warriors and can also escape",
           "rule": {
             "rule": "And",
             "options": [],
@@ -16212,7 +16212,7 @@
       ],
       "4000": [
         {
-          "explanation": "Can reach the xinopherydon by flying and have a casting weapon to be able to defeat it",
+          "explanation": "Requires that you can reach the xinopherydon by flying and have a casting weapon to be able to defeat it",
           "rule": {
             "rule": "And",
             "options": [],
@@ -16305,7 +16305,7 @@
           }
         },
         {
-          "explanation": "Can reach the xinopherydon with an antigrav potion and have a casting weapon to be able to defeat it",
+          "explanation": "Requires that you can reach the xinopherydon with an antigrav potion and have a casting weapon to be able to defeat it",
           "rule": {
             "rule": "And",
             "options": [],
@@ -16470,7 +16470,7 @@
       ],
       "4001": [
         {
-          "explanation": "Can reach the chest by flying",
+          "explanation": "Requires that you can clear the platforming challenge by flying",
           "rule": {
             "rule": "Or",
             "options": [],
@@ -16514,7 +16514,7 @@
           }
         },
         {
-          "explanation": "Can reach the chest with an antigrav potion",
+          "explanation": "Requires that you can clear the platforming challenge using an antigrav potion",
           "rule": {
             "rule": "And",
             "options": [],
@@ -17023,7 +17023,7 @@
       ],
       "1500": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you are strong enough to defeat the knights",
           "rule": {
             "rule": "And",
             "options": [],
@@ -17219,7 +17219,7 @@
       ],
       "1501": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you are strong enough to defeat the knights",
           "rule": {
             "rule": "And",
             "options": [],
@@ -17539,7 +17539,7 @@
       ],
       "2400": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you can cause the developer to spawn a black hole on top of himself, while you escape unscathed",
           "rule": {
             "rule": "And",
             "options": [],
@@ -17639,7 +17639,7 @@
       ],
       "2300": [
         {
-          "explanation": "TODO",
+          "explanation": "Requires that you are strong enough to defeat the devil",
           "rule": {
             "rule": "And",
             "options": [],
@@ -17767,7 +17767,7 @@
       ],
       "1600": [
         {
-          "explanation": "Available once shop is unlocked",
+          "explanation": "Requires that you are strong enough to defeat the giant nougat monster",
           "rule": {
             "rule": "And",
             "options": [],
@@ -17949,7 +17949,7 @@
       ],
       "5000": [
         {
-          "explanation": "Available once PLAY stones are collected",
+          "explanation": "Requires that you have the PLAY stones to place in the tower",
           "rule": {
             "rule": "And",
             "options": [],
@@ -17997,7 +17997,7 @@
       ],
       "4800": [
         {
-          "explanation": "Octopus King Crown gives you confidence",
+          "explanation": "Requires that you have extra confidence",
           "rule": {
             "rule": "Has",
             "options": [],
