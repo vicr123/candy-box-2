@@ -7,7 +7,7 @@ import {executeArchipelagoCommand} from "../../ArchipelagoCommandEngine";
 import {Button} from "../../../react/Button";
 import {useTranslation} from "react-i18next";
 
-export function TextClientWindow() {
+export function TextClientWindow({onRaise}: {onRaise: () => void}) {
     const [message, setMessage] = useState("")
     const [messageHistory, setMessageHistory] = useState([...Archipelago.messageHistory]);
     const textAreaRef = useRef<HTMLDivElement>(null);
@@ -60,7 +60,7 @@ export function TextClientWindow() {
         }
     }, [messageHistory])
 
-    return <Window title={t("textClient")} onClose={() => Archipelago.textClientOpen.current = false} initialWidth={600} initialHeight={400}>
+    return <Window title={t("textClient")} onClose={() => Archipelago.textClientOpen.current = false} initialWidth={600} initialHeight={400} onRaise={onRaise}>
         <div className={Styles.textArea} ref={textAreaRef} onScroll={checkScroll}>
             <div style={{flexGrow: 1}} />
             {messageHistory.map((message, idx) => <MessageItem nodes={message} key={`${idx}-${message.grouping}`} />)}

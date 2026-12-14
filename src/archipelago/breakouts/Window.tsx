@@ -5,12 +5,13 @@ import Styles from "./window.module.css";
 const RESIZE_MARGIN = 8;
 type ResizeEdge = 'top' | 'right' | 'bottom' | 'left' | 'top-left' | 'top-right' | 'bottom-left' | 'bottom-right' | null;
 
-export function Window({title, onClose, children, initialWidth, initialHeight}: {
+export function Window({title, onClose, children, initialWidth, initialHeight, onRaise}: {
     title: string,
     onClose: () => void,
     children: ReactNode,
     initialWidth?: number;
     initialHeight?: number;
+    onRaise: () => void;
 }) {
     const [rolledUp, setRolledUp] = useState(false)
     const nodeRef = useRef<HTMLDivElement>({} as any);
@@ -133,7 +134,7 @@ export function Window({title, onClose, children, initialWidth, initialHeight}: 
             onDrag={(e, delta) => setPosition({x: delta.x, y: delta.y})}
             handle={`.${Styles.trackerHeader}`}
         >
-            <div ref={nodeRef}>
+            <div ref={nodeRef} onMouseDownCapture={onRaise}>
                 <div
                     className={Styles.trackerWrapper}
                     style={{width: `${width}px`, height: rolledUp ? undefined : `${height}px`, cursor}}

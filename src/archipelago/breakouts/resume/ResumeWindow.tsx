@@ -5,7 +5,7 @@ import {useMemo} from "react";
 import Styles from "./ResumeWindow.module.css";
 import {useTranslation} from "react-i18next";
 
-export function ResumeWindow() {
+export function ResumeWindow({onRaise}: {onRaise: () => void}) {
     const [, setResumeOpen] = useObservable(Archipelago.resumeOpen);
     const [resumeItems, setResumeItems] = useObservable(Archipelago.resumeItems);
 
@@ -20,7 +20,7 @@ export function ResumeWindow() {
         setResumeItems([]);
     }
 
-    return <Window title={t("resume")} onClose={dismiss} initialWidth={600} initialHeight={400}>
+    return <Window title={t("resume")} onClose={dismiss} initialWidth={600} initialHeight={400} onRaise={onRaise}>;
         <div className={Styles.container}>
             <span>{t("resumeText")}</span>
             {groupedItems.map((items) => {
