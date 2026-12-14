@@ -98,6 +98,62 @@ export class Cfg extends Place{
         // The checkbox
         this.renderArea.addCheckbox(x + Algo.takeBiggest(Database.getText("cfgInvertColors").length, Database.getTranslatedText("cfgInvertColors").length) + 2, y, new CallbackCollection(this.invertColorsChecked.bind(this)), new CallbackCollection(this.invertColorsUnchecked.bind(this)), "cfgInvertColorsCheckbox", Saving.loadBool("gameInvertedColors"));
     }
+
+    private drawCfgBrowserNotifications(x: number, y: number): void{
+        if ("Notification" in window) {
+            switch (Notification.permission) {
+                case "default":
+                    // Text
+                    this.renderArea.drawString(Database.getText("cfgBrowserNotifications"), x, y);
+                    this.renderArea.drawString(Database.getTranslatedText("cfgBrowserNotifications"), x, y + 1, true);
+
+                    this.renderArea.addAsciiRealButton(Database.getText("cfgBrowserNotificationsEnable"), x + Algo.takeBiggest(Database.getText("cfgBrowserNotifications").length, Database.getTranslatedText("cfgBrowserNotifications").length) + 2, y, "enableBrowserNotificationsButton", Database.getTranslatedText("cfgBrowserNotificationsEnable"));
+                    this.renderArea.addLinkCall(".enableBrowserNotificationsButton", new CallbackCollection(this.browserNotificationsRequest.bind(this)));
+                    break;
+                case "denied":
+                    this.renderArea.drawString(Database.getText("cfgBrowserNotificationsDenied"), x, y);
+                    this.renderArea.drawString(Database.getTranslatedText("cfgBrowserNotificationsDenied"), x, y + 1, true);
+                    break;
+                case "granted":
+                    // Text
+                    this.renderArea.drawString(Database.getText("cfgBrowserNotifications"), x, y);
+                    this.renderArea.drawString(Database.getTranslatedText("cfgBrowserNotifications"), x, y + 1, true);
+
+                    // The checkbox
+                    this.renderArea.addCheckbox(x + Algo.takeBiggest(Database.getText("cfgBrowserNotifications").length, Database.getTranslatedText("cfgBrowserNotifications").length) + 2, y, new CallbackCollection(this.browserNotificationsChecked.bind(this)), new CallbackCollection(this.browserNotificationsUnchecked.bind(this)), "cfgBrowserNotificationsCheckbox", Saving.loadBool("gameBrowserNotifications"));
+                    break;
+
+            }
+        } else {
+            this.renderArea.drawString(Database.getText("cfgBrowserNotificationsUnsupported"), x, y);
+            this.renderArea.drawString(Database.getTranslatedText("cfgBrowserNotificationsUnsupported"), x, y + 1, true);
+        }
+    }
+
+    private browserNotificationsRequest(): void{
+        Notification.requestPermission().then(permission => {
+            if (permission == "granted") {
+                this.browserNotificationsChecked();
+            } else {
+                this.update();
+                this.getGame().updatePlace();
+            }
+        })
+    }
+
+    private browserNotificationsChecked(): void{
+        this.setBrowserNotifications(true);
+    }
+
+    private browserNotificationsUnchecked(): void{
+        this.setBrowserNotifications(false);
+    }
+
+    private setBrowserNotifications(browserNotifications: boolean): void{
+        Saving.saveBool("gameBrowserNotifications", browserNotifications);
+        this.update();
+        this.getGame().updatePlace();
+    }
     
     private drawCfgLanguage(x: number, y: number): void{
         // Text
@@ -216,8 +272,10 @@ export class Cfg extends Place{
         
         // Invert colors checkbox
         this.drawCfgInvertColors(0, 12 + yAdd);
+
+        this.drawCfgBrowserNotifications(0, 16 + yAdd)
         
         // "About" section
-        this.drawAbout(0, 18 + yAdd);
+        this.drawAbout(0, 22 + yAdd);
     }
 }

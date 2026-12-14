@@ -114,6 +114,7 @@ import {ArchipelagoSaving} from "../archipelago/ArchipelagoSaving";
 Saving.registerBool("gameDebug", false);
 Saving.registerGlobalString("gameLanguage", "en");
 Saving.registerGlobalBoolean("gameInvertedColors", false);
+Saving.registerGlobalBoolean("gameBrowserNotifications", false);
 
 // EqItems
 Saving.registerString("gameWeaponSelected", "default");

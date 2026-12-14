@@ -9,6 +9,7 @@ import {Game} from "../main/Game";
 import {Archipelago} from "./Archipelago";
 import {Item} from "archipelago.js";
 import {san} from "../utils";
+import {Saving} from "../main/Saving";
 
 export class ArchipelagoNotificationTray {
     private statusBar: StatusBar;
@@ -342,6 +343,12 @@ export class ArchipelagoNotificationView {
         this.drawer.addToDrawer(this.root);
 
         this.timeout = window.setTimeout(() => this.dismiss(), 5000);
+
+        if ("Notification" in window && Notification.permission == "granted" && Saving.loadBool("gameBrowserNotifications") && !document.hasFocus()) {
+            new Notification(`${Database.getTranslatedTextWithFallback("apArchipelagoUpdate")} ${Archipelago.apSlot}`, {
+                body: `Candy Box 2:\n${pre.innerText}`
+            });
+        }
     }
 
     dismiss() {

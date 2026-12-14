@@ -543,5 +543,9 @@
     "apReconfigDescription": "If you regret setting any of these YAML options, you can reconfigure them here.",
     "apReconfigDeathLink": "Death Link",
     "apReconfigEnergyLink": "Energy Link",
-    "apTextClientOpen": "Text Client"
+    "apTextClientOpen": "Text Client",
+    "cfgBrowserNotifications": "Desktop Notifications",
+    "cfgBrowserNotificationsUnsupported": "Desktop Notifications cannot be enabled because your browser does not support them.",
+    "cfgBrowserNotificationsDenied": "Desktop Notifications cannot be enabled because you did not give permission to send notifications.",
+    "cfgBrowserNotificationsEnable": "Enable"
 }

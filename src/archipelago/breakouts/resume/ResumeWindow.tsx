@@ -20,7 +20,7 @@ export function ResumeWindow({onRaise}: {onRaise: () => void}) {
         setResumeItems([]);
     }
 
-    return <Window title={t("resume")} onClose={dismiss} initialWidth={600} initialHeight={400} onRaise={onRaise}>;
+    return <Window title={t("resume")} onClose={dismiss} initialWidth={600} initialHeight={400} onRaise={onRaise}>
         <div className={Styles.container}>
             <span>{t("resumeText")}</span>
             {groupedItems.map((items) => {
