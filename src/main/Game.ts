@@ -1144,9 +1144,7 @@ export class Game{
         if (Archipelago.connectionStatus.current.status != "connected") return;
 
         if (this.firstOneSecondMethod) {
-            const processedItems = this.itemProcessing.processedItems;
-            if (processedItems.length > 0) {
-                Archipelago.resumeItems.current = processedItems;
+            if (Archipelago.resumeItems.current.length > 0) {
                 Archipelago.resumeOpen.current = true;
             }
             this.firstOneSecondMethod = false;

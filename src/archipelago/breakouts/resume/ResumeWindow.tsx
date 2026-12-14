@@ -7,7 +7,7 @@ import {useTranslation} from "react-i18next";
 
 export function ResumeWindow() {
     const [, setResumeOpen] = useObservable(Archipelago.resumeOpen);
-    const [resumeItems] = useObservable(Archipelago.resumeItems);
+    const [resumeItems, setResumeItems] = useObservable(Archipelago.resumeItems);
 
     const {t} = useTranslation();
 
@@ -15,7 +15,12 @@ export function ResumeWindow() {
         return [...Map.groupBy(resumeItems, (item) => item.id).values()];
     }, [resumeItems]);
 
-    return <Window title={t("resume")} onClose={() => setResumeOpen(false)} initialWidth={600} initialHeight={400}>
+    const dismiss = () => {
+        setResumeOpen(false);
+        setResumeItems([]);
+    }
+
+    return <Window title={t("resume")} onClose={dismiss} initialWidth={600} initialHeight={400}>
         <div className={Styles.container}>
             <span>{t("resumeText")}</span>
             {groupedItems.map((items) => {

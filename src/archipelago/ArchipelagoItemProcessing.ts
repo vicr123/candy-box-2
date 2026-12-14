@@ -19,14 +19,14 @@ Archipelago.client.items.on("itemsReceived", async (items, startingIndex) => {
 });
 
 export class ArchipelagoItemProcessing {
-    processedItems: Item[];
-
     constructor(game: Game) {
-        this.processedItems = [];
         Archipelago.events.on("itemToBeProcessed", (item: Item) => {
             if (item.receiver.name != Archipelago.client.name) return;
 
-            this.processedItems.push(item);
+            Archipelago.resumeItems.current = [...Archipelago.resumeItems.current, item];
+            if (Archipelago.connectionStatus.current.status == "connected" && !document.hasFocus()) {
+                Archipelago.resumeOpen.current = true;
+            }
 
             const itemKey = Object.keys(ArchipelagoItem).find(x => ArchipelagoItem[x] == item.id - ArchipelagoItemBaseId) as keyof typeof ArchipelagoItem;
             grantArchipelagoItem(game, itemKey)
